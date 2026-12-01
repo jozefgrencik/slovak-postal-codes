@@ -289,7 +289,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 03215,SK0315510904,Partizánska Ľupča,415753,Magurka,Magurka,48.94395,19.43156,61,61
 03223,SK0315510335,Bobrovník,415881,Tvarožná,Tvarozna,49.10905,19.46860,28,28
 03223,SK0315510335,Bobrovník,415893,Hliník,Hlinik,49.12307,19.48812,31,31
-03223,SK0315510572,Kvačany,405012,Dlhá Lúka,Dlha Luka,49.16399,19.53609,116,116
+03223,SK0315510572,Kvačany,405012,Dlhá Lúka,Dlha Luka,49.16399,19.53609,117,117
 03223,SK0315510653,Liptovská Sielnica,415832,Brnice,Brnice,49.13742,19.51312,6,6
 03223,SK0315510700,Liptovské Matiašovce,415819,Vyšné Matiašovce,Vysne Matiasovce,49.16377,19.55956,60,60
 03223,SK0315510700,Liptovské Matiašovce,415821,Nižné Matiašovce,Nizne Matiasovce,49.15348,19.54724,114,114
@@ -733,7 +733,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 91626,SK0224506443,Považany,407896,Kríž nad Váhom,Kriz nad Vahom,48.70610,17.84578,243,243
 91626,SK0224506443,Považany,407902,Mošovce,Mosovce,48.71432,17.84547,186,186
 91626,SK0224506443,Považany,407914,Vieska,Vieska,48.69945,17.85150,80,80
-91631,SK0224506125,Kočovce,404378,Beckovská Vieska,Beckovska Vieska,48.75224,17.88487,254,254
+91631,SK0224506125,Kočovce,404378,Beckovská Vieska,Beckovska Vieska,48.75224,17.88487,255,255
 91631,SK0224506125,Kočovce,404391,Rakoľuby,Rakoluby,48.76064,17.88686,302,302
 91642,SK0224506265,Moravské Lieskové,412569,Šance,Sance,48.87009,17.74059,173,173
 91642,SK0224506265,Moravské Lieskové,412571,Bučkovec,Buckovec,48.85251,17.75918,171,171
@@ -824,7 +824,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 93037,SK0211501735,Lehnice,405190,Veľký Lég,Velky Leg,48.05332,17.45973,516,516
 93038,SK0211501808,Nový Život,407010,Eliášovce,Eliasovce,48.11885,17.46582,659,659
 93038,SK0211501808,Nový Život,407021,Tonkovce,Tonkovce,48.11851,17.44173,480,480
-93038,SK0211501808,Nový Život,407033,Vojtechovce,Vojtechovce,48.10117,17.47748,229,229
+93038,SK0211501808,Nový Život,407033,Vojtechovce,Vojtechovce,48.10117,17.47748,238,238
 93039,SK0211501662,Janíky,404019,Búštelek,Bustelek,48.14508,17.39134,66,66
 93039,SK0211501662,Janíky,404021,Dolné Janíky,Dolne Janiky,48.13422,17.40544,249,249
 93039,SK0211501662,Janíky,404032,Horné Janíky,Horne Janiky,48.14122,17.39386,293,293
@@ -890,7 +890,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 93701,SK0232502731,Sikenica,408682,Trhyňa,Trhyna,48.06294,18.71688,166,166
 93701,SK0232502731,Sikenica,408694,Veľký Pesek,Velky Pesek,48.07500,18.71667,165,165
 93701,SK0232502987,Želiezovce,409250,Svodov,Svodov,48.07957,18.65531,198,396
-93701,SK0232502987,Želiezovce,411360,Mikula,Mikula,48.06467,18.66266,390,780
+93701,SK0232502987,Želiezovce,411360,Mikula,Mikula,48.06467,18.66266,389,778
 93701,SK0232502987,Želiezovce,415935,Veľký Dvor,Velky Dvor,48.04078,18.59649,82,164
 93701,SK0232502987,Želiezovce,415947,Rozina,Rozina,48.06021,18.58928,19,38
 93701,SK0232502987,Želiezovce,415959,Karolína,Karolina,48.02474,18.60833,25,50
