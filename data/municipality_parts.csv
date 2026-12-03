@@ -141,7 +141,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 02054,SK0228513342,Lysá pod Makytou,414335,Dešná,Desna,49.20949,18.16559,239,239
 02055,SK0228513300,Lazy pod Makytou,405139,Dubková,Dubkova,49.21172,18.21402,265,265
 02061,SK0228513326,Lednické Rovne,403386,Horenická Hôrka,Horenicka Horka,49.07406,18.29465,415,415
-02061,SK0228513326,Lednické Rovne,403398,Medné,Medne,49.08578,18.28768,94,94
+02061,SK0228513326,Lednické Rovne,403398,Medné,Medne,49.08578,18.28768,95,95
 02062,SK0228557501,Kvašov,400051,Močiare,Mociare,49.08282,18.22006,24,24
 02201,SK0312509132,Čadca,401950,Horelica,Horelica,49.42722,18.81496,560,1120
 02201,SK0312509132,Čadca,417403,Vojty,Vojty,49.39139,18.77752,82,164
@@ -203,7 +203,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 02355,SK0312509515,Vysoká nad Kysucou,417154,Jedľovník,Jedlovnik,49.35792,18.51749,57,57
 02356,SK0312509299,Makov,402126,Čierne,Cierne,49.35211,18.47764,254,254
 02356,SK0312509299,Makov,417221,Trojačka,Trojacka,49.37751,18.43989,126,126
-02356,SK0312509299,Makov,417233,Potok,Potok,49.38109,18.47107,117,117
+02356,SK0312509299,Makov,417233,Potok,Potok,49.38109,18.47107,118,118
 02356,SK0312509299,Makov,417245,Kopanice,Kopanice,49.34874,18.42472,300,300
 02401,SK0314509256,Kysucké Nové Mesto,417269,Dubie,Dubie,49.29838,18.76179,139,278
 02401,SK031B517402,Žilina,401663,Brodno,Brodno,49.27331,18.76672,13,26
@@ -540,7 +540,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 08001,SK0417524140,Prešov,414270,Cemjata,Cemjata,48.98061,21.17253,4,8
 08005,SK0417524140,Prešov,408890,Solivar,Solivar,48.97694,21.26815,2517,5034
 08005,SK0417524140,Prešov,409297,Šalgovík,Salgovik,48.99787,21.28533,2,4
-08006,SK0417518590,Ľubotice,414098,Šarišské Lúky,Sarisske Luky,49.01449,21.26467,282,282
+08006,SK0417518590,Ľubotice,414098,Šarišské Lúky,Sarisske Luky,49.01449,21.26467,285,285
 08006,SK0417524140,Prešov,406752,Nižná Šebastová,Nizna Sebastova,49.02411,21.27901,1472,2944
 08006,SK0417524140,Prešov,409297,Šalgovík,Salgovik,48.99840,21.28645,4,8
 08006,SK0417525430,Vyšná Šebastová,413987,Severná,Severna,49.02483,21.33310,91,91
@@ -618,7 +618,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 90042,SK0108508098,Miloslavov,417520,Alžbetin Dvor,Alzbetin Dvor,48.08811,17.31492,2246,2246
 90042,SK0108545333,Dunajská Lužná,404044,Jánošíková,Janosikova,48.07794,17.26541,1139,1139
 90042,SK0108545333,Dunajská Lužná,406879,Nová Lipnica,Nova Lipnica,48.08119,17.27100,592,592
-90042,SK0108545333,Dunajská Lužná,406922,Nové Košariská,Nove Kosariska,48.08933,17.26692,1570,1570
+90042,SK0108545333,Dunajská Lužná,406922,Nové Košariská,Nove Kosariska,48.08933,17.26692,1571,1571
 90044,SK0108508276,Tomášov,409662,Malý Madaras,Maly Madaras,48.14206,17.37264,42,42
 90044,SK0108508276,Tomášov,417488,Doma,Doma,48.15465,17.34693,107,107
 90046,SK0108508110,Most pri Bratislave,406340,Studené,Studene,48.13112,17.29765,562,562
@@ -707,7 +707,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 91333,SK0229506010,Horná Súča,412727,Horná Závrská,Horna Zavrska,48.97601,17.95219,87,87
 91333,SK0229506010,Horná Súča,412739,Dúbrava,Dubrava,48.95649,17.96623,261,261
 91333,SK0229506010,Horná Súča,412741,Dolná Závrská,Dolna Zavrska,48.97213,17.96235,56,56
-91401,SK0229506559,Trenčianska Teplá,402394,Dobrá,Dobra,48.92298,18.10406,288,288
+91401,SK0229506559,Trenčianska Teplá,402394,Dobrá,Dobra,48.92298,18.10406,289,289
 91441,SK0229506281,Nemšová,404329,Kľúčové,Klucove,48.94930,18.08914,231,462
 91441,SK0229506281,Nemšová,405530,Ľuborča,Luborca,48.96131,18.10526,411,822
 91441,SK0229506281,Nemšová,411048,Trenčianska Závada,Trencianska Zavada,48.97807,18.07093,113,226
@@ -791,11 +791,11 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 93002,SK0211501859,Orechová Potôň,407252,Orechová Potôň-Lúky,Orechova Poton-Luky,48.08283,17.61755,8,8
 93003,SK0211501697,Kostolné Kračany,404536,Amadeho Kračany,Amadeho Kracany,47.96330,17.57683,160,160
 93003,SK0211501697,Kostolné Kračany,404550,Kynceľove Kračany,Kyncelove Kracany,47.97034,17.56010,75,75
-93003,SK0211501697,Kostolné Kračany,404561,Moravské Kračany,Moravske Kracany,47.96935,17.56225,117,117
+93003,SK0211501697,Kostolné Kračany,404561,Moravské Kračany,Moravske Kracany,47.96935,17.56225,116,116
 93003,SK0211501697,Kostolné Kračany,404573,Pinkove Kračany,Pinkove Kracany,47.97319,17.57251,193,193
 93003,SK0211501697,Kostolné Kračany,416769,Šipošovské Kračany,Siposovske Kracany,47.96949,17.57475,285,285
 93003,SK0211501701,Kráľovičove Kračany,404720,Etreho Kračany,Etreho Kracany,47.98208,17.54588,170,170
-93003,SK0211501701,Kráľovičove Kračany,404731,Jastrabie Kračany,Jastrabie Kracany,48.00202,17.54832,131,131
+93003,SK0211501701,Kráľovičove Kračany,404731,Jastrabie Kračany,Jastrabie Kracany,48.00202,17.54832,133,133
 93003,SK0211501701,Kráľovičove Kračany,404743,Kľúčiarove Kračany,Kluciarove Kracany,47.96693,17.54206,89,89
 93003,SK0211501701,Kráľovičove Kračany,404767,Lesné Kračany,Lesne Kracany,47.99175,17.56242,176,176
 93003,SK0211501743,Lúč na Ostrove,405591,Malá Lúč,Mala Luc,47.97239,17.50306,307,307
