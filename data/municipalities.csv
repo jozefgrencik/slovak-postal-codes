@@ -33,7 +33,7 @@ SK0106508012,Kostolište,Kostoliste,municipality,,SK0106,Malacky,SK010,Bratislav
 SK0106508021,Kuchyňa,Kuchyna,municipality,,SK0106,Malacky,SK010,Bratislavský,48.40608,17.15816,813,813,90052
 SK0106508039,Láb,Lab,municipality,,SK0106,Malacky,SK010,Bratislavský,48.36418,16.97459,1052,1052,90067
 SK0106508055,Lozorno,Lozorno,municipality,,SK0106,Malacky,SK010,Bratislavský,48.33479,17.04207,1329,1329,90055
-SK0106508063,Malacky,Malacky,city,,SK0106,Malacky,SK010,Bratislavský,48.43685,17.02123,4783,9566,90101
+SK0106508063,Malacky,Malacky,city,,SK0106,Malacky,SK010,Bratislavský,48.43685,17.02123,4784,9568,90101
 SK0106508080,Marianka,Marianka,municipality,,SK0106,Malacky,SK010,Bratislavský,48.24830,17.05559,1231,1231,90033
 SK0106508161,Pernek,Pernek,municipality,,SK0106,Malacky,SK010,Bratislavský,48.36721,17.14646,419,419,90053
 SK0106508195,Plavecký Štvrtok,Plavecky Stvrtok,municipality,,SK0106,Malacky,SK010,Bratislavský,48.37707,17.00266,1197,1197,90068
@@ -49,7 +49,7 @@ SK0107507873,Doľany,Dolany,municipality,,SK0107,Pezinok,SK010,Bratislavský,48.
 SK0107507881,Dubová,Dubova,municipality,,SK0107,Pezinok,SK010,Bratislavský,48.36613,17.33921,462,462,90090
 SK0107507946,Jablonec,Jablonec,municipality,,SK0107,Pezinok,SK010,Bratislavský,48.33480,17.44610,416,416,90086
 SK0107507989,Svätý Jur,Svaty Jur,city,,SK0107,Pezinok,SK010,Bratislavský,48.25301,17.21339,2073,4146,90021
-SK0107508047,Limbach,Limbach,municipality,,SK0107,Pezinok,SK010,Bratislavský,48.28909,17.22226,995,995,90091
+SK0107508047,Limbach,Limbach,municipality,,SK0107,Pezinok,SK010,Bratislavský,48.28909,17.22226,996,996,90091
 SK0107508101,Modra,Modra,city,,SK0107,Pezinok,SK010,Bratislavský,48.34103,17.31028,3733,7466,82102|90001
 SK0107508179,Pezinok,Pezinok,city,,SK0107,Pezinok,SK010,Bratislavský,48.29040,17.26389,5331,10662,82101|82109|83101|83107|84106|84107|84110|85110|90091|90201|90203
 SK0107508187,Píla,Pila,municipality,,SK0107,Pezinok,SK010,Bratislavský,48.39088,17.33161,218,218,90089
@@ -62,9 +62,9 @@ SK0107508322,Vištuk,Vistuk,municipality,,SK0107,Pezinok,SK010,Bratislavský,48.
 SK0108503681,Boldog,Boldog,municipality,,SK0108,Senec,SK010,Bratislavský,48.23772,17.43141,292,292,92526
 SK0108503797,Hrubá Borša,Hruba Borsa,municipality,,SK0108,Senec,SK010,Bratislavský,48.18013,17.49046,989,989,90050
 SK0108503801,Hrubý Šúr,Hruby Sur,municipality,,SK0108,Senec,SK010,Bratislavský,48.17013,17.42010,516,516,90301
-SK0108503819,Hurbanova Ves,Hurbanova Ves,municipality,,SK0108,Senec,SK010,Bratislavský,48.15304,17.43899,335,335,90301
+SK0108503819,Hurbanova Ves,Hurbanova Ves,municipality,,SK0108,Senec,SK010,Bratislavský,48.15304,17.43899,336,336,90301
 SK0108503851,Kostolná pri Dunaji,Kostolna pri Dunaji,municipality,,SK0108,Senec,SK010,Bratislavský,48.18326,17.43417,461,461,90301
-SK0108503894,Kráľová pri Senci,Kralova pri Senci,municipality,,SK0108,Senec,SK010,Bratislavský,48.19796,17.44823,977,977,81106|82101|90050|90301
+SK0108503894,Kráľová pri Senci,Kralova pri Senci,municipality,,SK0108,Senec,SK010,Bratislavský,48.19796,17.44823,979,979,81106|82101|90050|90301
 SK0108503983,Reca,Reca,municipality,,SK0108,Senec,SK010,Bratislavský,48.23127,17.45391,748,748,90301|92526
 SK0108507814,Bernolákovo,Bernolakovo,municipality,,SK0108,Senec,SK010,Bratislavský,48.19650,17.30237,4341,4341,90027
 SK0108507822,Blatné,Blatne,municipality,,SK0108,Senec,SK010,Bratislavský,48.26574,17.41863,739,739,90082
@@ -88,13 +88,13 @@ SK0108555487,Igram,Igram,municipality,,SK0108,Senec,SK010,Bratislavský,48.28368
 SK0108555495,Kaplna,Kaplna,municipality,,SK0108,Senec,SK010,Bratislavský,48.29545,17.45568,344,344,90084
 SK0108555509,Zálesie,Zalesie,municipality,,SK0108,Senec,SK010,Bratislavský,48.16648,17.27451,1153,1153,90028
 SK0108582549,Nový Svet,Novy Svet,municipality,,SK0108,Senec,SK010,Bratislavský,48.21404,17.47794,79,79,90301
-SK0211501433,Dunajská Streda,Dunajska Streda,city,,SK0211,Dunajská Streda,SK021,Trnavský,47.99746,17.61420,8459,16918,92901|93021
-SK0211501441,Báč,Bac,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.00398,17.37681,385,385,93030
+SK0211501433,Dunajská Streda,Dunajska Streda,city,,SK0211,Dunajská Streda,SK021,Trnavský,47.99746,17.61420,8460,16920,92901|93021
+SK0211501441,Báč,Bac,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.00398,17.37681,386,386,93030
 SK0211501450,Baka,Baka,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.90594,17.52556,784,784,93004
 SK0211501468,Baloň,Balon,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.82914,17.67359,439,439,93008
 SK0211501484,Blahová,Blahova,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.08572,17.54056,423,423,93052
 SK0211501492,Blatná na Ostrove,Blatna na Ostrove,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.00418,17.44085,599,599,93032
-SK0211501506,Boheľov,Bohelov,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.91866,17.69316,307,307,92901
+SK0211501506,Boheľov,Bohelov,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.91866,17.69316,308,308,92901
 SK0211501514,Čakany,Cakany,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.11655,17.36285,432,432,93040
 SK0211501522,Veľký Meder,Velky Meder,city,,SK0211,Dunajská Streda,SK021,Trnavský,47.85661,17.76867,5134,10268,93201
 SK0211501531,Čiližská Radvaň,Cilizska Radvan,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.83214,17.69533,748,748,93008
@@ -111,7 +111,7 @@ SK0211501654,Jahodná,Jahodna,municipality,,SK0211,Dunajská Streda,SK021,Trnavs
 SK0211501662,Janíky,Janiky,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.13887,17.39885,608,608,93039
 SK0211501671,Jurová,Jurova,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.93385,17.52293,372,372,93004
 SK0211501689,Kľúčovec,Klucovec,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.79456,17.72145,358,358,93007
-SK0211501697,Kostolné Kračany,Kostolne Kracany,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.97140,17.57244,1028,1028,93003
+SK0211501697,Kostolné Kračany,Kostolne Kracany,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.97140,17.57244,1030,1030,93003
 SK0211501701,Kráľovičove Kračany,Kralovicove Kracany,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.98686,17.55130,925,925,93003
 SK0211501719,Kútniky,Kutniky,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.97944,17.65724,1013,1013,92901
 SK0211501727,Kvetoslavov,Kvetoslavov,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.05389,17.34829,1243,1243,93041
@@ -134,15 +134,15 @@ SK0211501913,Štvrtok na Ostrove,Stvrtok na Ostrove,municipality,,SK0211,Dunajsk
 SK0211501921,Topoľníky,Topolniky,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.96736,17.78571,2286,2286,93011
 SK0211501930,Ňárad,Narad,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.83706,17.61327,595,595,93006
 SK0211501956,Trnávka,Trnavka,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.01161,17.40397,395,395,93032
-SK0211501964,Trstená na Ostrove,Trstena na Ostrove,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.91912,17.49893,456,456,93004
+SK0211501964,Trstená na Ostrove,Trstena na Ostrove,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.91912,17.49893,458,458,93004
 SK0211501972,Veľká Paka,Velka Paka,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.04157,17.40023,662,662,93051
 SK0211501981,Veľké Blahovo,Velke Blahovo,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.01028,17.57641,919,919,93001
-SK0211501999,Vojka nad Dunajom,Vojka nad Dunajom,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.97077,17.38820,625,625,93031
-SK0211502006,Vrakúň,Vrakun,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.94058,17.60248,1892,1892,93025
-SK0211502014,Vydrany,Vydrany,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.01834,17.58762,1093,1093,93016
+SK0211501999,Vojka nad Dunajom,Vojka nad Dunajom,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.97077,17.38820,627,627,93031
+SK0211502006,Vrakúň,Vrakun,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.94058,17.60248,1893,1893,93025
+SK0211502014,Vydrany,Vydrany,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.01834,17.58762,1096,1096,93016
 SK0211502022,Zlaté Klasy,Zlate Klasy,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.12017,17.41964,1079,1079,93039
 SK0211503461,Bodíky,Bodiky,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.92658,17.45221,630,630,93031
-SK0211555517,Bellova Ves,Bellova Ves,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.08852,17.50899,316,316,93052
+SK0211555517,Bellova Ves,Bellova Ves,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.08852,17.50899,317,317,93052
 SK0211555541,Dunajský Klátov,Dunajsky Klatov,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.03150,17.68953,542,542,93021
 SK0211555568,Horné Mýto,Horne Myto,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.01086,17.75136,513,513,93013
 SK0211555576,Trhová Hradská,Trhova Hradska,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.98944,17.74966,1350,1350,93013
@@ -150,7 +150,7 @@ SK0211555606,Macov,Macov,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,4
 SK0211555649,Mad,Mad,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.95309,17.65969,410,410,93014
 SK0211555665,Malé Dvorníky,Male Dvorniky,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.01129,17.64163,825,825,92901
 SK0211555673,Veľké Dvorníky,Velke Dvorniky,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.99900,17.65350,832,832,92901
-SK0211555720,Povoda,Povoda,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.97338,17.63645,687,687,92901
+SK0211555720,Povoda,Povoda,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.97338,17.63645,688,688,92901
 SK0211555746,Vieska,Vieska,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.00372,17.52846,326,326,93002
 SK0211580554,Čenkovce,Cenkovce,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,48.10360,17.43837,561,561,93039
 SK0211580597,Kyselica,Kyselica,municipality,,SK0211,Dunajská Streda,SK021,Trnavský,47.98730,17.38821,279,279,93030|93031
@@ -162,7 +162,7 @@ SK0212503703,Čierny Brod,Cierny Brod,municipality,,SK0212,Galanta,SK021,Trnavsk
 SK0212503746,Dolné Saliby,Dolne Saliby,municipality,,SK0212,Galanta,SK021,Trnavský,48.10646,17.78200,890,890,92502
 SK0212503754,Dolný Chotár,Dolny Chotar,municipality,,SK0212,Galanta,SK021,Trnavský,48.00073,17.86342,160,160,92541
 SK0212503762,Gáň,Gan,municipality,,SK0212,Galanta,SK021,Trnavský,48.23074,17.71926,367,367,92401
-SK0212503771,Horné Saliby,Horne Saliby,municipality,,SK0212,Galanta,SK021,Trnavský,48.12369,17.75103,1324,1324,92502|92503
+SK0212503771,Horné Saliby,Horne Saliby,municipality,,SK0212,Galanta,SK021,Trnavský,48.12369,17.75103,1325,1325,92502|92503
 SK0212503789,Hoste,Hoste,municipality,,SK0212,Galanta,SK021,Trnavský,48.26108,17.63867,192,192,92545
 SK0212503827,Jánovce,Janovce,municipality,,SK0212,Galanta,SK021,Trnavský,48.17775,17.53102,251,251,92522
 SK0212503835,Jelka,Jelka,municipality,,SK0212,Galanta,SK021,Trnavský,48.14499,17.50727,1601,1601,92523
@@ -200,14 +200,14 @@ SK0213507032,Hlohovec,Hlohovec,city,,SK0213,Hlohovec,SK021,Trnavský,48.43067,17
 SK0213507075,Horné Otrokovce,Horne Otrokovce,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.49173,17.87928,340,340,92062
 SK0213507130,Jalšové,Jalsove,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.50773,17.82999,198,198,92231
 SK0213507172,Kľačany,Klacany,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.39002,17.87299,433,433,92064
-SK0213507202,Koplotovce,Koplotovce,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.47714,17.80779,338,338,92001
+SK0213507202,Koplotovce,Koplotovce,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.47714,17.80779,339,339,92001
 SK0213507253,Leopoldov,Leopoldov,city,,SK0213,Hlohovec,SK021,Trnavský,48.44484,17.76460,1671,3342,92041
 SK0213507288,Madunice,Madunice,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.47731,17.78042,805,805,92242
 SK0213507326,Merašice,Merasice,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.46205,17.94627,189,189,92061
 SK0213507415,Pastuchov,Pastuchov,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.42474,17.87768,393,393,92063
 SK0213507521,Sasinkovo,Sasinkovo,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.37184,17.85153,360,360,92065
 SK0213507539,Siladice,Siladice,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.35917,17.74444,306,306,92052
-SK0213507661,Trakovice,Trakovice,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.43865,17.71020,519,519,91933
+SK0213507661,Trakovice,Trakovice,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.43865,17.71020,520,520,91933
 SK0213507792,Žlkovce,Zlkovce,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.45996,17.71737,221,221,92042
 SK0213518620,Ratkovce,Ratkovce,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.46745,17.72120,143,143,92042
 SK0213556521,Dolné Zelenice,Dolne Zelenice,municipality,,SK0213,Hlohovec,SK021,Trnavský,48.37675,17.74668,266,266,92052
@@ -260,7 +260,7 @@ SK0215504521,Lakšárska Nová Ves,Laksarska Nova Ves,municipality,,SK0215,Senic
 SK0215504572,Moravský Svätý Ján,Moravsky Svaty Jan,municipality,,SK0215,Senica,SK021,Trnavský,48.58768,17.00128,985,985,90871
 SK0215504602,Osuské,Osuske,municipality,,SK0215,Senica,SK021,Trnavský,48.62910,17.43927,398,398,90612
 SK0215504645,Plavecký Peter,Plavecky Peter,municipality,,SK0215,Senica,SK021,Trnavský,48.53613,17.32890,334,334,90635
-SK0215504653,Podbranč,Podbranc,municipality,,SK0215,Senica,SK021,Trnavský,48.72956,17.44957,390,390,90605
+SK0215504653,Podbranč,Podbranc,municipality,,SK0215,Senica,SK021,Trnavský,48.72956,17.44957,391,391,90605
 SK0215504700,Prietrž,Prietrz,municipality,,SK0215,Senica,SK021,Trnavský,48.67968,17.44616,439,439,90611
 SK0215504726,Prievaly,Prievaly,municipality,,SK0215,Senica,SK021,Trnavský,48.55800,17.34789,446,446,90634
 SK0215504777,Rovensko,Rovensko,municipality,,SK0215,Senica,SK021,Trnavský,48.71166,17.37726,175,175,90501
@@ -384,11 +384,11 @@ SK0221556742,Pochabany,Pochabany,municipality,,SK0221,Bánovce nad Bebravou,SK02
 SK0221556793,Borčany,Borcany,municipality,,SK0221,Bánovce nad Bebravou,SK022,Trenčiansky,48.65794,18.21845,116,116,95636
 SK0222512885,Bolešov,Bolesov,municipality,,SK0222,Ilava,SK022,Trenčiansky,48.98731,18.15462,576,576,01853
 SK0222512931,Červený Kameň,Cerveny Kamen,municipality,,SK0222,Ilava,SK022,Trenčiansky,49.08823,18.18048,367,367,01856
-SK0222513016,Dubnica nad Váhom,Dubnica nad Vahom,city,,SK0222,Ilava,SK022,Trenčiansky,48.95827,18.16997,4336,8672,01841
+SK0222513016,Dubnica nad Váhom,Dubnica nad Vahom,city,,SK0222,Ilava,SK022,Trenčiansky,48.95827,18.16997,4337,8674,01841
 SK0222513024,Dulov,Dulov,municipality,,SK0222,Ilava,SK022,Trenčiansky,49.03754,18.25092,345,345,01852
 SK0222513091,Horná Poruba,Horna Poruba,municipality,,SK0222,Ilava,SK022,Trenčiansky,48.94239,18.30408,471,471,01835
 SK0222513156,Ilava,Ilava,city,,SK0222,Ilava,SK022,Trenčiansky,48.99408,18.23313,2341,4682,01901
-SK0222513253,Košeca,Koseca,municipality,,SK0222,Ilava,SK022,Trenčiansky,49.00736,18.26055,1128,1128,01864
+SK0222513253,Košeca,Koseca,municipality,,SK0222,Ilava,SK022,Trenčiansky,49.00736,18.26055,1133,1133,01864
 SK0222513296,Ladce,Ladce,municipality,,SK0222,Ilava,SK022,Trenčiansky,49.03503,18.28797,1030,1030,01863
 SK0222513351,Košecké Podhradie,Kosecke Podhradie,municipality,,SK0222,Ilava,SK022,Trenčiansky,48.97740,18.31118,626,626,01831
 SK0222513385,Mikušovce,Mikusovce,municipality,,SK0222,Ilava,SK022,Trenčiansky,49.06363,18.20627,364,364,01857
@@ -424,7 +424,7 @@ SK0224505846,Beckov,Beckov,municipality,,SK0224,Nové Mesto nad Váhom,SK022,Tre
 SK0224505871,Bošáca,Bosaca,municipality,,SK0224,Nové Mesto nad Váhom,SK022,Trenčiansky,48.83406,17.83823,668,668,91307
 SK0224505889,Brunovce,Brunovce,municipality,,SK0224,Nové Mesto nad Váhom,SK022,Trenčiansky,48.67369,17.85350,279,279,91625
 SK0224505897,Bzince pod Javorinou,Bzince pod Javorinou,municipality,,SK0224,Nové Mesto nad Váhom,SK022,Trenčiansky,48.80865,17.75255,1040,1040,91611
-SK0224505901,Čachtice,Cachtice,municipality,,SK0224,Nové Mesto nad Váhom,SK022,Trenčiansky,48.71217,17.78851,1276,1276,91621
+SK0224505901,Čachtice,Cachtice,municipality,,SK0224,Nové Mesto nad Váhom,SK022,Trenčiansky,48.71217,17.78851,1277,1277,91621
 SK0224505919,Častkovce,Castkovce,municipality,,SK0224,Nové Mesto nad Váhom,SK022,Trenčiansky,48.69103,17.78199,529,529,91627
 SK0224505951,Dolné Srnie,Dolne Srnie,municipality,,SK0224,Nové Mesto nad Váhom,SK022,Trenčiansky,48.80147,17.81785,441,441,91641
 SK0224505994,Hôrka nad Váhom,Horka nad Vahom,municipality,,SK0224,Nové Mesto nad Váhom,SK022,Trenčiansky,48.71735,17.89016,344,344,91632
@@ -454,7 +454,7 @@ SK0224506672,Višňové,Visnove,municipality,,SK0224,Nové Mesto nad Váhom,SK02
 SK0224556424,Haluzice,Haluzice,municipality,,SK0224,Nové Mesto nad Váhom,SK022,Trenčiansky,48.82306,17.86752,77,77,91307
 SK0224556441,Zemianske Podhradie,Zemianske Podhradie,municipality,,SK0224,Nové Mesto nad Váhom,SK022,Trenčiansky,48.84187,17.83179,328,328,91307
 SK0224556459,Nová Ves nad Váhom,Nova Ves nad Vahom,municipality,,SK0224,Nové Mesto nad Váhom,SK022,Trenčiansky,48.73341,17.88780,274,274,91631
-SK0225505129,Malé Kršteňany,Male Krstenany,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.63865,18.42529,260,260,95803
+SK0225505129,Malé Kršteňany,Male Krstenany,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.63865,18.42529,261,261,95803
 SK0225505170,Nadlice,Nadlice,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.62157,18.24909,264,264,95632
 SK0225505196,Nedanovce,Nedanovce,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.59379,18.29590,259,259,95843
 SK0225505307,Ostratice,Ostratice,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.64741,18.27620,320,320,95634
@@ -468,7 +468,7 @@ SK0225505803,Žabokreky nad Nitrou,Zabokreky nad Nitrou,municipality,,SK0225,Par
 SK0225542733,Bošany,Bosany,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.58020,18.24906,1157,1157,95618
 SK0225542962,Hradište,Hradiste,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.68386,18.37465,376,376,95854
 SK0225543004,Chynorany,Chynorany,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.60915,18.27267,1043,1043,95633
-SK0225543047,Klátova Nová Ves,Klatova Nova Ves,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.56358,18.30933,719,719,95844
+SK0225543047,Klátova Nová Ves,Klatova Nova Ves,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.56358,18.30933,718,718,95844
 SK0225543055,Kolačno,Kolacno,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.59296,18.42563,405,405,95841
 SK0225556173,Livina,Livina,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.64825,18.25061,57,57,95632
 SK0225556190,Livinské Opatovce,Livinske Opatovce,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.64901,18.23194,113,113,95632
@@ -477,7 +477,7 @@ SK0225556271,Turčianky,Turcianky,municipality,,SK0225,Partizánske,SK022,Trenč
 SK0225556416,Ješkova Ves,Jeskova Ves,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.54867,18.34462,237,237,95845
 SK0225580449,Brodzany,Brodzany,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.60848,18.34234,424,424,95842
 SK0225580953,Malé Uherce,Male Uherce,municipality,,SK0225,Partizánske,SK022,Trenčiansky,48.62073,18.40199,486,486,95803
-SK0226512842,Považská Bystrica,Povazska Bystrica,city,,SK0226,Považská Bystrica,SK022,Trenčiansky,49.11687,18.45404,7424,14848,01701|01704|01705|01706|01707|95841
+SK0226512842,Považská Bystrica,Povazska Bystrica,city,,SK0226,Považská Bystrica,SK022,Trenčiansky,49.11687,18.45404,7425,14850,01701|01704|01705|01706|01707|95841
 SK0226512915,Brvnište,Brvniste,municipality,,SK0226,Považská Bystrica,SK022,Trenčiansky,49.21386,18.42550,620,620,01812
 SK0226512966,Dolná Mariková,Dolna Marikova,municipality,,SK0226,Považská Bystrica,SK022,Trenčiansky,49.20727,18.35744,800,800,01802
 SK0226513008,Domaniža,Domaniza,municipality,,SK0226,Považská Bystrica,SK022,Trenčiansky,49.04480,18.55562,581,581,01816
@@ -501,7 +501,7 @@ SK0226557561,Čelkova Lehota,Celkova Lehota,municipality,,SK0226,Považská Byst
 SK0226557579,Malé Lednice,Male Lednice,municipality,,SK0226,Považská Bystrica,SK022,Trenčiansky,49.06856,18.57254,233,233,01816
 SK0226557595,Sádočné,Sadocne,municipality,,SK0226,Považská Bystrica,SK022,Trenčiansky,49.01830,18.54520,80,80,01816
 SK0226557609,Ďurďové,Durdove,municipality,,SK0226,Považská Bystrica,SK022,Trenčiansky,49.02722,18.49866,96,96,01822
-SK0226557633,Bodiná,Bodina,municipality,,SK0226,Považská Bystrica,SK022,Trenčiansky,49.10819,18.56153,227,227,01815
+SK0226557633,Bodiná,Bodina,municipality,,SK0226,Považská Bystrica,SK022,Trenčiansky,49.10819,18.56153,228,228,01815
 SK0226558222,Počarová,Pocarova,municipality,,SK0226,Považská Bystrica,SK022,Trenčiansky,49.06911,18.51252,78,78,01815
 SK0226580856,Horný Lieskov,Horny Lieskov,municipality,,SK0226,Považská Bystrica,SK022,Trenčiansky,49.06337,18.43082,235,235,01821
 SK0226580864,Podskalie,Podskalie,municipality,,SK0226,Považská Bystrica,SK022,Trenčiansky,49.04383,18.45577,134,134,01822
@@ -528,7 +528,7 @@ SK0227514101,Kostolná Ves,Kostolna Ves,municipality,,SK0227,Prievidza,SK022,Tre
 SK0227514110,Koš,Kos,municipality,,SK0227,Prievidza,SK022,Trenčiansky,48.73669,18.60278,313,313,97241
 SK0227514128,Lazany,Lazany,municipality,,SK0227,Prievidza,SK022,Trenčiansky,48.82046,18.62020,755,755,97211
 SK0227514136,Lehota pod Vtáčnikom,Lehota pod Vtacnikom,municipality,,SK0227,Prievidza,SK022,Trenčiansky,48.69563,18.60524,1301,1301,97242
-SK0227514144,Liešťany,Liestany,municipality,,SK0227,Prievidza,SK022,Trenčiansky,48.82837,18.47864,487,487,97227
+SK0227514144,Liešťany,Liestany,municipality,,SK0227,Prievidza,SK022,Trenčiansky,48.82848,18.47860,488,488,97227
 SK0227514179,Malá Čausa,Mala Causa,municipality,,SK0227,Prievidza,SK022,Trenčiansky,48.79853,18.70128,325,325,97101
 SK0227514187,Malinová,Malinova,municipality,,SK0227,Prievidza,SK022,Trenčiansky,48.85464,18.61361,413,413,97213
 SK0227514209,Nedožery-Brezany,Nedozery-Brezany,municipality,,SK0227,Prievidza,SK022,Trenčiansky,48.81877,18.64709,825,825,97212
@@ -578,7 +578,7 @@ SK0228557471,Streženice,Strezenice,municipality,,SK0228,Púchov,SK022,Trenčian
 SK0228557498,Vydrná,Vydrna,municipality,,SK0228,Púchov,SK022,Trenčiansky,49.20451,18.25205,206,206,02053
 SK0228557501,Kvašov,Kvasov,municipality,,SK0228,Púchov,SK022,Trenčiansky,49.07007,18.22721,258,258,02062
 SK0228557692,Horná Breznica,Horna Breznica,municipality,,SK0228,Púchov,SK022,Trenčiansky,49.11023,18.25067,236,236,02061
-SK0229505820,Trenčín,Trencin,city,,SK0229,Trenčín,SK022,Trenčiansky,48.89318,18.03589,9204,18408,01701|01705|01707|91101|91105|91106|91108|91321|91338|95801|95806|97228
+SK0229505820,Trenčín,Trencin,city,,SK0229,Trenčín,SK022,Trenčiansky,48.89318,18.03589,9207,18414,01701|01705|01707|91101|91105|91106|91108|91321|91338|95801|95806|97228
 SK0229505838,Adamovské Kochanovce,Adamovske Kochanovce,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.85262,17.93067,333,333,91305
 SK0229505854,Bobot,Bobot,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.80520,18.19164,336,336,91325
 SK0229505935,Dolná Poruba,Dolna Poruba,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.90649,18.29240,426,426,91443
@@ -603,7 +603,7 @@ SK0229506478,Selec,Selec,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.78
 SK0229506508,Soblahov,Soblahov,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.86239,18.07402,825,825,91338
 SK0229506532,Svinná,Svinna,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.78727,18.16308,632,632,91324
 SK0229506541,Štvrtok,Stvrtok,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.81944,17.88095,202,202,91305
-SK0229506559,Trenčianska Teplá,Trencianska Tepla,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.93236,18.11968,1690,1690,91401
+SK0229506559,Trenčianska Teplá,Trencianska Tepla,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.93236,18.11968,1697,1697,91401
 SK0229506567,Trenčianska Turná,Trencianska Turna,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.85038,18.01972,1404,1404,91321
 SK0229506591,Trenčianske Jastrabie,Trencianske Jastrabie,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.79959,18.11005,593,593,91322
 SK0229506605,Trenčianske Mitice,Trencianske Mitice,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.81598,18.11773,440,440,91322
@@ -615,7 +615,7 @@ SK0229545741,Trenčianske Stankovce,Trencianske Stankovce,municipality,,SK0229,T
 SK0229546682,Skalka nad Váhom,Skalka nad Vahom,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.93137,18.07240,496,496,91331
 SK0229556475,Zamarovce,Zamarovce,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.90902,18.04969,587,587,91105
 SK0229581348,Petrova Lehota,Petrova Lehota,municipality,,SK0229,Trenčín,SK022,Trenčiansky,48.87052,18.17321,135,135,91326
-SK0231501026,Komárno,Komarno,city,,SK0231,Komárno,SK023,Nitriansky,47.76942,18.11169,9383,18766,94501|94504|94505
+SK0231501026,Komárno,Komarno,city,,SK0231,Komárno,SK023,Nitriansky,47.76942,18.11169,9384,18768,94501|94504|94505
 SK0231501034,Bajč,Bajc,municipality,,SK0231,Komárno,SK023,Nitriansky,47.92224,18.20967,402,402,94654
 SK0231501042,Bodza,Bodza,municipality,,SK0231,Komárno,SK023,Nitriansky,47.83334,17.83022,245,245,94616
 SK0231501069,Brestovec,Brestovec,municipality,,SK0231,Komárno,SK023,Nitriansky,47.86217,17.82243,444,444,94617
@@ -631,7 +631,7 @@ SK0231501166,Imeľ,Imel,municipality,,SK0231,Komárno,SK023,Nitriansky,47.90329,
 SK0231501174,Iža,Iza,municipality,,SK0231,Komárno,SK023,Nitriansky,47.75230,18.22796,1045,1045,94639
 SK0231501182,Kameničná,Kamenicna,municipality,,SK0231,Komárno,SK023,Nitriansky,47.81772,18.03955,998,998,94601
 SK0231501191,Klížska Nemá,Klizska Nema,municipality,,SK0231,Komárno,SK023,Nitriansky,47.75193,17.81844,327,327,94619
-SK0231501204,Kolárovo,Kolarovo,city,,SK0231,Komárno,SK023,Nitriansky,47.91539,17.99370,4696,9392,94603
+SK0231501204,Kolárovo,Kolarovo,city,,SK0231,Komárno,SK023,Nitriansky,47.91539,17.99370,4695,9390,94603
 SK0231501212,Kravany nad Dunajom,Kravany nad Dunajom,municipality,,SK0231,Komárno,SK023,Nitriansky,47.76378,18.48187,455,455,94636
 SK0231501221,Lipové,Lipove,municipality,,SK0231,Komárno,SK023,Nitriansky,47.83887,17.85606,232,232,94614
 SK0231501239,Marcelová,Marcelova,municipality,,SK0231,Komárno,SK023,Nitriansky,47.78926,18.28282,2223,2223,94632
@@ -648,7 +648,7 @@ SK0231501344,Sokolce,Sokolce,municipality,,SK0231,Komárno,SK023,Nitriansky,47.8
 SK0231501352,Šrobárová,Srobarova,municipality,,SK0231,Komárno,SK023,Nitriansky,47.80459,18.32289,202,202,94632
 SK0231501361,Tôň,Ton,municipality,,SK0231,Komárno,SK023,Nitriansky,47.80440,17.83667,552,552,94614|94615
 SK0231501379,Trávnik,Travnik,municipality,,SK0231,Komárno,SK023,Nitriansky,47.77549,17.79427,447,447,94619
-SK0231501387,Veľké Kosihy,Velke Kosihy,municipality,,SK0231,Komárno,SK023,Nitriansky,47.75799,17.88188,720,720,94621
+SK0231501387,Veľké Kosihy,Velke Kosihy,municipality,,SK0231,Komárno,SK023,Nitriansky,47.75799,17.88188,724,724,94621
 SK0231501395,Bátorove Kosihy,Batorove Kosihy,municipality,,SK0231,Komárno,SK023,Nitriansky,47.82971,18.41314,1976,1976,94634
 SK0231501409,Vrbová nad Váhom,Vrbova nad Vahom,municipality,,SK0231,Komárno,SK023,Nitriansky,47.84870,18.06067,322,322,94501
 SK0231501417,Zemianska Olča,Zemianska Olca,municipality,,SK0231,Komárno,SK023,Nitriansky,47.80914,17.86757,1391,1391,94614
@@ -656,7 +656,7 @@ SK0231501425,Zlatná na Ostrove,Zlatna na Ostrove,municipality,,SK0231,Komárno,
 SK0231555819,Bodzianske Lúky,Bodzianske Luky,municipality,,SK0231,Komárno,SK023,Nitriansky,47.88967,17.89969,147,147,94614
 SK0231555827,Virt,Virt,municipality,,SK0231,Komárno,SK023,Nitriansky,47.75127,18.32288,376,376,94638
 SK0231580911,Holiare,Holiare,municipality,,SK0231,Komárno,SK023,Nitriansky,47.82693,17.81617,415,415,94616
-SK0232502031,Levice,Levice,city,,SK0232,Levice,SK023,Nitriansky,48.21333,18.60998,8497,16994,93401|93405|93551
+SK0232502031,Levice,Levice,city,,SK0232,Levice,SK023,Nitriansky,48.21333,18.60998,8500,17000,93401|93405|93551
 SK0232502049,Bajka,Bajka,municipality,,SK0232,Levice,SK023,Nitriansky,48.15153,18.51862,93,93,93551
 SK0232502057,Bátovce,Batovce,municipality,,SK0232,Levice,SK023,Nitriansky,48.28798,18.75322,864,864,93503
 SK0232502065,Beša,Besa,municipality,,SK0232,Levice,SK023,Nitriansky,48.14219,18.40135,334,334,93536
@@ -664,7 +664,7 @@ SK0232502073,Bielovce,Bielovce,municipality,,SK0232,Levice,SK023,Nitriansky,47.9
 SK0232502090,Bory,Bory,municipality,,SK0232,Levice,SK023,Nitriansky,48.17997,18.74915,145,145,93587
 SK0232502103,Brhlovce,Brhlovce,municipality,,SK0232,Levice,SK023,Nitriansky,48.21501,18.73880,269,269,93502
 SK0232502111,Čajkov,Cajkov,municipality,,SK0232,Levice,SK023,Nitriansky,48.29341,18.60109,697,697,93524
-SK0232502120,Čaka,Caka,municipality,,SK0232,Levice,SK023,Nitriansky,48.04011,18.47322,448,448,93568
+SK0232502120,Čaka,Caka,municipality,,SK0232,Levice,SK023,Nitriansky,48.04011,18.47322,449,449,93568
 SK0232502154,Demandice,Demandice,municipality,,SK0232,Levice,SK023,Nitriansky,48.12499,18.78256,462,462,93585
 SK0232502162,Devičany,Devicany,municipality,,SK0232,Levice,SK023,Nitriansky,48.32388,18.70584,338,338,93504
 SK0232502171,Dolná Seč,Dolna Sec,municipality,,SK0232,Levice,SK023,Nitriansky,48.17629,18.56142,306,306,93531
@@ -728,7 +728,7 @@ SK0232502863,Tlmače,Tlmace,city,,SK0232,Levice,SK023,Nitriansky,48.29267,18.522
 SK0232502871,Tupá,Tupa,municipality,,SK0232,Levice,SK023,Nitriansky,48.11405,18.89233,331,331,93584
 SK0232502880,Turá,Tura,municipality,,SK0232,Levice,SK023,Nitriansky,48.15513,18.58099,95,95,93551
 SK0232502898,Uhliská,Uhliska,municipality,,SK0232,Levice,SK023,Nitriansky,48.40247,18.75246,197,197,93505
-SK0232502910,Veľké Ludince,Velke Ludince,municipality,,SK0232,Levice,SK023,Nitriansky,47.96264,18.50865,893,893,93565
+SK0232502910,Veľké Ludince,Velke Ludince,municipality,,SK0232,Levice,SK023,Nitriansky,47.96264,18.50865,894,894,93565
 SK0232502928,Veľké Turovce,Velke Turovce,municipality,,SK0232,Levice,SK023,Nitriansky,48.10389,18.94438,374,374,93581
 SK0232502936,Veľký Ďur,Velky Dur,municipality,,SK0232,Levice,SK023,Nitriansky,48.20852,18.45088,708,708,93534
 SK0232502944,Vyškovce nad Ipľom,Vyskovce nad Iplom,municipality,,SK0232,Levice,SK023,Nitriansky,48.05683,18.86744,345,345,93577
@@ -745,7 +745,7 @@ SK0232580937,Bohunice,Bohunice,municipality,,SK0232,Levice,SK023,Nitriansky,48.3
 SK0232581135,Malé Kozmálovce,Male Kozmalovce,municipality,,SK0232,Levice,SK023,Nitriansky,48.27402,18.51074,282,282,93521
 SK0232581160,Veľké Kozmálovce,Velke Kozmalovce,municipality,,SK0232,Levice,SK023,Nitriansky,48.27147,18.53944,399,399,93521
 SK0232581895,Hrkovce,Hrkovce,municipality,,SK0232,Levice,SK023,Nitriansky,48.08918,18.90325,305,305,93601
-SK0233500011,Nitra,Nitra,city,,SK0233,Nitra,SK023,Nitriansky,48.30939,18.08448,17493,34986,94901|94905|94907|94911|95141
+SK0233500011,Nitra,Nitra,city,,SK0233,Nitra,SK023,Nitriansky,48.30939,18.08448,17495,34990,94901|94905|94907|94911|95141
 SK0233500020,Alekšince,Aleksince,municipality,,SK0233,Nitra,SK023,Nitriansky,48.36230,17.94789,749,749,95122
 SK0233500046,Báb,Bab,municipality,,SK0233,Nitra,SK023,Nitriansky,48.30894,17.86986,556,556,95134
 SK0233500071,Branč,Branc,municipality,,SK0233,Nitra,SK023,Nitriansky,48.21401,18.14239,865,865,95113
@@ -753,7 +753,7 @@ SK0233500101,Čakajovce,Cakajovce,municipality,,SK0233,Nitra,SK023,Nitriansky,48
 SK0233500135,Čeľadice,Celadice,municipality,,SK0233,Nitra,SK023,Nitriansky,48.32540,18.24122,441,441,95103
 SK0233500160,Čifáre,Cifare,municipality,,SK0233,Nitra,SK023,Nitriansky,48.23270,18.39004,333,333,95161
 SK0233500194,Dolné Obdokovce,Dolne Obdokovce,municipality,,SK0233,Nitra,SK023,Nitriansky,48.31178,18.20838,437,437,95102
-SK0233500232,Golianovo,Golianovo,municipality,,SK0233,Nitra,SK023,Nitriansky,48.26957,18.19077,791,791,95108
+SK0233500232,Golianovo,Golianovo,municipality,,SK0233,Nitra,SK023,Nitriansky,48.26957,18.19077,792,792,95108
 SK0233500313,Hruboňovo,Hrubonovo,municipality,,SK0233,Nitra,SK023,Nitriansky,48.44550,18.02531,311,311,95125
 SK0233500356,Jarok,Jarok,municipality,,SK0233,Nitra,SK023,Nitriansky,48.27747,17.95994,859,859,95148
 SK0233500372,Jelenec,Jelenec,municipality,,SK0233,Nitra,SK023,Nitriansky,48.37900,18.22522,882,882,95173
@@ -768,7 +768,7 @@ SK0233500518,Veľké Chyndice,Velke Chyndice,municipality,,SK0233,Nitra,SK023,Ni
 SK0233500534,Malé Zálužie,Male Zaluzie,municipality,,SK0233,Nitra,SK023,Nitriansky,48.43586,17.98461,167,167,95124
 SK0233500569,Melek,Melek,municipality,,SK0233,Nitra,SK023,Nitriansky,48.20072,18.33308,308,308,95201
 SK0233500577,Mojmírovce,Mojmirovce,municipality,,SK0233,Nitra,SK023,Nitriansky,48.20922,18.06158,1182,1182,95115
-SK0233500631,Nová Ves nad Žitavou,Nova Ves nad Zitavou,municipality,,SK0233,Nitra,SK023,Nitriansky,48.29077,18.32434,625,625,95151
+SK0233500631,Nová Ves nad Žitavou,Nova Ves nad Zitavou,municipality,,SK0233,Nitra,SK023,Nitriansky,48.29077,18.32434,626,626,95151
 SK0233500640,Nové Sady,Nove Sady,municipality,,SK0233,Nitra,SK023,Nitriansky,48.41436,17.97628,589,589,95124
 SK0233500666,Paňa,Pana,municipality,,SK0233,Nitra,SK023,Nitriansky,48.23254,18.22730,247,247,95105
 SK0233500674,Podhorany,Podhorany,municipality,,SK0233,Nitra,SK023,Nitriansky,48.38105,18.11703,524,524,95146
@@ -798,8 +798,8 @@ SK0233555967,Telince,Telince,municipality,,SK0233,Nitra,SK023,Nitriansky,48.2305
 SK0233555991,Svätoplukovo,Svatoplukovo,municipality,,SK0233,Nitra,SK023,Nitriansky,48.22608,18.05474,617,617,95116
 SK0233556696,Nitrianske Hrnčiarovce,Nitrianske Hrnciarovce,municipality,,SK0233,Nitra,SK023,Nitriansky,48.33219,18.12379,1147,1147,94901|95101
 SK0233556785,Malé Chyndice,Male Chyndice,municipality,,SK0233,Nitra,SK023,Nitriansky,48.30320,18.28567,185,185,95154
-SK0233558320,Ivanka pri Nitre,Ivanka pri Nitre,municipality,,SK0233,Nitra,SK023,Nitriansky,48.24168,18.11900,1250,1250,95112
-SK0233580899,Lužianky,Luzianky,municipality,,SK0233,Nitra,SK023,Nitriansky,48.34243,18.02804,1705,1705,94901|95141
+SK0233558320,Ivanka pri Nitre,Ivanka pri Nitre,municipality,,SK0233,Nitra,SK023,Nitriansky,48.24168,18.11900,1251,1251,95112
+SK0233580899,Lužianky,Luzianky,municipality,,SK0233,Nitra,SK023,Nitriansky,48.34243,18.02804,1713,1713,94901|95141
 SK0233581097,Ľudovítová,Ludovitova,municipality,,SK0233,Nitra,SK023,Nitriansky,48.39666,18.07782,79,79,95144
 SK0233581623,Babindol,Babindol,municipality,,SK0233,Nitra,SK023,Nitriansky,48.28876,18.23988,257,257,95153
 SK0233581691,Štefanovičová,Stefanovicova,municipality,,SK0233,Nitra,SK023,Nitriansky,48.18956,18.09376,165,165,95115
@@ -833,7 +833,7 @@ SK0234503240,Kamenín,Kamenin,municipality,,SK0234,Nové Zámky,SK023,Nitriansky
 SK0234503258,Kamenný Most,Kamenny Most,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,47.85111,18.65785,726,726,94358
 SK0234503266,Kmeťovo,Kmetovo,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,48.16840,18.28006,431,431,94162
 SK0234503274,Kolta,Kolta,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,48.01732,18.41453,635,635,94133
-SK0234503282,Komjatice,Komjatice,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,48.15470,18.17061,1704,1704,94106
+SK0234503282,Komjatice,Komjatice,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,48.15470,18.17061,1709,1709,94106
 SK0234503291,Komoča,Komoca,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,47.95044,18.02232,706,706,94121
 SK0234503312,Leľa,Lela,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,47.85762,18.77182,225,225,94365
 SK0234503321,Lipová,Lipova,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,48.11173,18.17687,766,766,94102
@@ -856,7 +856,7 @@ SK0234503525,Salka,Salka,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,47.8
 SK0234503533,Semerovo,Semerovo,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,48.00997,18.35162,639,639,94132
 SK0234503541,Sikenička,Sikenicka,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,47.93598,18.68234,269,269,94359
 SK0234503550,Strekov,Strekov,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,47.90237,18.41692,1284,1284,94137
-SK0234503568,Svodín,Svodin,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,47.91094,18.49960,1626,1626,94354
+SK0234503568,Svodín,Svodin,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,47.91094,18.49960,1625,1625,94354
 SK0234503576,Šarkan,Sarkan,municipality,,SK0234,Nové Zámky,SK023,Nitriansky,47.86183,18.55546,254,254,94342
 SK0234503584,Štúrovo,Sturovo,city,,SK0234,Nové Zámky,SK023,Nitriansky,47.79642,18.71437,3605,7210,94301
 SK0234503592,Šurany,Surany,city,,SK0234,Nové Zámky,SK023,Nitriansky,48.08897,18.18356,3314,6628,94201
@@ -1048,7 +1048,7 @@ SK0315510271,Beňadiková,Benadikova,municipality,,SK0315,Liptovský Mikuláš,S
 SK0315510319,Bobrovček,Bobrovcek,municipality,,SK0315,Liptovský Mikuláš,SK031,Žilinský,49.14269,19.60152,106,106,03221
 SK0315510327,Bobrovec,Bobrovec,municipality,,SK0315,Liptovský Mikuláš,SK031,Žilinský,49.11940,19.61208,833,833,03105|03221
 SK0315510335,Bobrovník,Bobrovnik,municipality,,SK0315,Liptovský Mikuláš,SK031,Žilinský,49.11832,19.47807,142,142,03223
-SK0315510351,Bukovina,Bukovina,municipality,,SK0315,Liptovský Mikuláš,SK031,Žilinský,49.13455,19.47085,88,88,03223
+SK0315510351,Bukovina,Bukovina,municipality,,SK0315,Liptovský Mikuláš,SK031,Žilinský,49.13455,19.47085,89,89,03223
 SK0315510386,Demänovská Dolina,Demanovska Dolina,municipality,,SK0315,Liptovský Mikuláš,SK031,Žilinský,48.98986,19.57635,453,453,03101
 SK0315510408,Dúbrava,Dubrava,municipality,,SK0315,Liptovský Mikuláš,SK031,Žilinský,49.03834,19.49987,534,534,03212
 SK0315510416,Galovany,Galovany,municipality,,SK0315,Liptovský Mikuláš,SK031,Žilinský,49.07220,19.53180,139,139,03211
@@ -1151,12 +1151,12 @@ SK0317509779,Krušetnica,Krusetnica,municipality,,SK0317,Námestovo,SK031,Žilin
 SK0317509809,Lokca,Lokca,municipality,,SK0317,Námestovo,SK031,Žilinský,49.36542,19.41327,759,759,02951
 SK0317509817,Lomná,Lomna,municipality,,SK0317,Námestovo,SK031,Žilinský,49.36044,19.30300,256,256,02954
 SK0317509850,Mútne,Mutne,municipality,,SK0317,Námestovo,SK031,Žilinský,49.46646,19.32071,915,915,02963
-SK0317509868,Námestovo,Namestovo,city,,SK0317,Námestovo,SK031,Žilinský,49.40882,19.47570,2209,4418,02901|02943
+SK0317509868,Námestovo,Namestovo,city,,SK0317,Námestovo,SK031,Žilinský,49.40882,19.47570,2210,4420,02901|02943
 SK0317509884,Novoť,Novot,municipality,,SK0317,Námestovo,SK031,Žilinský,49.42947,19.26135,1088,1088,02955|02963
 SK0317509892,Oravská Jasenica,Oravska Jasenica,municipality,,SK0317,Námestovo,SK031,Žilinský,49.39290,19.43838,664,664,02964
-SK0317509906,Oravská Lesná,Oravska Lesna,municipality,,SK0317,Námestovo,SK031,Žilinský,49.36867,19.17171,1462,1462,02957
+SK0317509906,Oravská Lesná,Oravska Lesna,municipality,,SK0317,Námestovo,SK031,Žilinský,49.36867,19.17171,1464,1464,02957
 SK0317509914,Oravská Polhora,Oravska Polhora,municipality,,SK0317,Námestovo,SK031,Žilinský,49.52068,19.44702,1268,1268,02947
-SK0317509931,Oravské Veselé,Oravske Vesele,municipality,,SK0317,Námestovo,SK031,Žilinský,49.47164,19.38113,1009,1009,02962
+SK0317509931,Oravské Veselé,Oravske Vesele,municipality,,SK0317,Námestovo,SK031,Žilinský,49.47164,19.38113,1010,1010,02962
 SK0317510025,Rabča,Rabca,municipality,,SK0317,Námestovo,SK031,Žilinský,49.48446,19.47688,1571,1571,02944
 SK0317510033,Rabčice,Rabcice,municipality,,SK0317,Námestovo,SK031,Žilinský,49.50727,19.52120,720,720,02945
 SK0317510050,Sihelné,Sihelne,municipality,,SK0317,Námestovo,SK031,Žilinský,49.50701,19.41688,649,649,02401|02946|02947
@@ -1174,7 +1174,7 @@ SK0318510548,Komjatná,Komjatna,municipality,,SK0318,Ružomberok,SK031,Žilinsk�
 SK0318510599,Likavka,Likavka,municipality,,SK0318,Ružomberok,SK031,Žilinský,49.09233,19.30933,1109,1109,03401|03495
 SK0318510629,Liptovská Lúžna,Liptovska Luzna,municipality,,SK0318,Ružomberok,SK031,Žilinský,48.93963,19.32310,1289,1289,03472
 SK0318510637,Liptovská Osada,Liptovska Osada,municipality,,SK0318,Ružomberok,SK031,Žilinský,48.95062,19.26590,742,742,03473
-SK0318510661,Liptovská Štiavnica,Liptovska Stiavnica,municipality,,SK0318,Ružomberok,SK031,Žilinský,49.05206,19.35298,662,662,03401
+SK0318510661,Liptovská Štiavnica,Liptovska Stiavnica,municipality,,SK0318,Ružomberok,SK031,Žilinský,49.05206,19.35298,663,663,03401
 SK0318510670,Liptovská Teplá,Liptovska Tepla,municipality,,SK0318,Ružomberok,SK031,Žilinský,49.10213,19.41083,511,511,03483
 SK0318510718,Liptovské Revúce,Liptovske Revuce,municipality,,SK0318,Ružomberok,SK031,Žilinský,48.92141,19.18136,747,747,03474
 SK0318510742,Liptovský Michal,Liptovsky Michal,municipality,,SK0318,Ružomberok,SK031,Žilinský,49.09547,19.43796,134,134,03483
@@ -1189,7 +1189,7 @@ SK0318511005,Liptovské Sliače,Liptovske Sliace,municipality,,SK0318,Ružombero
 SK0318511030,Stankovany,Stankovany,municipality,,SK0318,Ružomberok,SK031,Žilinský,49.14584,19.16960,518,518,03492
 SK0318511056,Štiavnička,Stiavnicka,municipality,,SK0318,Ružomberok,SK031,Žilinský,49.07294,19.34121,353,353,03401
 SK0318511064,Švošov,Svosov,municipality,,SK0318,Ružomberok,SK031,Žilinský,49.12418,19.19653,282,282,03491
-SK0318511102,Valaská Dubová,Valaska Dubova,municipality,,SK0318,Ružomberok,SK031,Žilinský,49.14120,19.29374,315,315,03496
+SK0318511102,Valaská Dubová,Valaska Dubova,municipality,,SK0318,Ružomberok,SK031,Žilinský,49.14120,19.29374,316,316,03496
 SK0319512044,Abramová,Abramova,municipality,,SK0319,Turčianske Teplice,SK031,Žilinský,48.93513,18.79474,157,157,03822
 SK0319512087,Blažovce,Blazovce,municipality,,SK0319,Turčianske Teplice,SK031,Žilinský,48.93811,18.84209,80,80,03844
 SK0319512095,Bodorová,Bodorova,municipality,,SK0319,Turčianske Teplice,SK031,Žilinský,48.90602,18.84900,133,133,03845
@@ -1217,7 +1217,7 @@ SK0319512699,Turček,Turcek,municipality,,SK0319,Turčianske Teplice,SK031,Žili
 SK0319512729,Turčianske Teplice,Turcianske Teplice,city,,SK0319,Turčianske Teplice,SK031,Žilinský,48.86630,18.85905,1730,3460,03901
 SK0319512788,Veľký Čepčín,Velky Cepcin,municipality,,SK0319,Turčianske Teplice,SK031,Žilinský,48.89385,18.80843,131,131,03845
 SK031A509604,Brezovica,Brezovica,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49.34224,19.65217,474,474,02801
-SK031A509655,Habovka,Habovka,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49.27793,19.61053,497,497,02732
+SK031A509655,Habovka,Habovka,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49.27793,19.61053,498,498,02732
 SK031A509663,Hladovka,Hladovka,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49.36978,19.75789,369,369,02713
 SK031A509795,Liesek,Liesek,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49.36223,19.67447,940,940,02712
 SK031A509876,Nižná,Nizna,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49.30948,19.52033,1294,1294,02743
@@ -1226,21 +1226,21 @@ SK031A509981,Podbiel,Podbiel,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49
 SK031A510076,Suchá Hora,Sucha Hora,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49.36622,19.78827,444,444,02713
 SK031A510084,Štefanov nad Oravou,Stefanov nad Oravou,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49.36306,19.53513,273,273,02744
 SK031A510106,Trstená,Trstena,city,,SK031A,Tvrdošín,SK031,Žilinský,49.36167,19.61082,2096,4192,02801
-SK031A510114,Tvrdošín,Tvrdosin,city,,SK031A,Tvrdošín,SK031,Žilinský,49.33108,19.55013,2126,4252,02744
-SK031A510173,Vitanová,Vitanova,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49.35513,19.72951,579,579,02712
+SK031A510114,Tvrdošín,Tvrdosin,city,,SK031A,Tvrdošín,SK031,Žilinský,49.33108,19.55013,2127,4254,02744
+SK031A510173,Vitanová,Vitanova,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49.35513,19.72951,580,580,02712
 SK031A510190,Zábiedovo,Zabiedovo,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49.32050,19.60768,309,309,02801
 SK031A510238,Zuberec,Zuberec,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49.25984,19.62377,836,836,02732
 SK031A518719,Čimhová,Cimhova,municipality,,SK031A,Tvrdošín,SK031,Žilinský,49.36203,19.69426,211,211,02712
-SK031B517402,Žilina,Zilina,city,,SK031B,Žilina,SK031,Žilinský,49.21681,18.74125,13270,26540,01001|01003|01004|01007|01008|01009|01014|01015|02401
+SK031B517402,Žilina,Zilina,city,,SK031B,Žilina,SK031,Žilinský,49.21681,18.74125,13271,26542,01001|01003|01004|01007|01008|01009|01014|01015|02401
 SK031B517429,Belá,Bela,municipality,,SK031B,Žilina,SK031,Žilinský,49.24310,18.95696,1310,1310,01305|01306
 SK031B517470,Čičmany,Cicmany,municipality,,SK031B,Žilina,SK031,Žilinský,48.95530,18.51615,328,328,01315
 SK031B517488,Divina,Divina,municipality,,SK031B,Žilina,SK031,Žilinský,49.28916,18.69269,806,806,01331
 SK031B517496,Divinka,Divinka,municipality,,SK031B,Žilina,SK031,Žilinský,49.25779,18.70381,342,342,01331
 SK031B517500,Dlhé Pole,Dlhe Pole,municipality,,SK031B,Žilina,SK031,Žilinský,49.30775,18.63118,1161,1161,01332
-SK031B517518,Dolná Tižina,Dolna Tizina,municipality,,SK031B,Žilina,SK031,Žilinský,49.21574,18.91709,515,515,01304|01305
+SK031B517518,Dolná Tižina,Dolna Tizina,municipality,,SK031B,Žilina,SK031,Žilinský,49.21574,18.91709,516,516,01304|01305
 SK031B517526,Dolný Hričov,Dolny Hricov,municipality,,SK031B,Žilina,SK031,Žilinský,49.22971,18.63447,570,570,01341
 SK031B517542,Fačkov,Fackov,municipality,,SK031B,Žilina,SK031,Žilinský,49.01146,18.60137,422,422,01315
-SK031B517551,Gbeľany,Gbelany,municipality,,SK031B,Žilina,SK031,Žilinský,49.21425,18.84638,538,538,01302
+SK031B517551,Gbeľany,Gbelany,municipality,,SK031B,Žilina,SK031,Žilinský,49.21425,18.84638,539,539,01302
 SK031B517577,Hôrky,Horky,municipality,,SK031B,Žilina,SK031,Žilinský,49.20621,18.69086,377,377,01004
 SK031B517593,Horný Hričov,Horny Hricov,municipality,,SK031B,Žilina,SK031,Žilinský,49.25593,18.66097,495,495,01342
 SK031B517640,Jasenové,Jasenove,municipality,,SK031B,Žilina,SK031,Žilinský,49.11043,18.63672,232,232,01319
@@ -1249,7 +1249,7 @@ SK031B517682,Konská,Konska,municipality,,SK031B,Žilina,SK031,Žilinský,49.116
 SK031B517704,Kotrčiná Lúčka,Kotrcina Lucka,municipality,,SK031B,Žilina,SK031,Žilinský,49.25081,18.83787,264,264,01302
 SK031B517712,Krasňany,Krasnany,municipality,,SK031B,Žilina,SK031,Žilinský,49.21267,18.88764,506,506,01303
 SK031B517721,Kunerad,Kunerad,municipality,,SK031B,Žilina,SK031,Žilinský,49.09971,18.70981,400,400,01313
-SK031B517739,Lietava,Lietava,municipality,,SK031B,Žilina,SK031,Žilinský,49.16956,18.67969,618,618,01318
+SK031B517739,Lietava,Lietava,municipality,,SK031B,Žilina,SK031,Žilinský,49.16956,18.67969,619,619,01318
 SK031B517755,Lietavská Svinná-Babkov,Lietavska Svinna-Babkov,municipality,,SK031B,Žilina,SK031,Žilinský,49.15325,18.66605,633,633,01311
 SK031B517763,Lutiše,Lutise,municipality,,SK031B,Žilina,SK031,Žilinský,49.28996,18.95769,393,393,01305
 SK031B517771,Lysica,Lysica,municipality,,SK031B,Žilina,SK031,Žilinský,49.24379,18.91875,408,408,01305
@@ -1300,7 +1300,7 @@ SK0321508659,Hrochoť,Hrochot,municipality,,SK0321,Banská Bystrica,SK032,Bansko
 SK0321508675,Brusno,Brusno,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.79269,19.38382,755,755,97662
 SK0321508713,Kordíky,Kordiky,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.77234,19.02628,296,296,97634
 SK0321508721,Králiky,Kraliky,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.73623,19.03284,419,419,97634
-SK0321508748,Ľubietová,Lubietova,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.74676,19.36471,760,760,97655
+SK0321508748,Ľubietová,Lubietova,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.74676,19.36471,761,761,97655
 SK0321508756,Lučatín,Lucatin,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.78297,19.31944,287,287,97661
 SK0321508764,Medzibrod,Medzibrod,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.79413,19.35461,533,533,97696
 SK0321508781,Môlča,Molca,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.71199,19.22959,144,144,97401
@@ -1314,8 +1314,8 @@ SK0321508926,Povrazník,Povraznik,municipality,,SK0321,Banská Bystrica,SK032,Ba
 SK0321508942,Priechod,Priechod,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.78118,19.23402,368,368,97611
 SK0321508969,Riečka,Riecka,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.75576,19.07249,354,354,97401|97634
 SK0321508977,Sebedín-Bečov,Sebedin-Becov,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.63948,19.24014,152,152,97401
-SK0321508985,Selce,Selce,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.76348,19.20313,855,855,97611
-SK0321509001,Slovenská Ľupča,Slovenska Lupca,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.76678,19.27409,1209,1209,97613
+SK0321508985,Selce,Selce,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.76348,19.20313,856,856,97611
+SK0321509001,Slovenská Ľupča,Slovenska Lupca,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.76678,19.27409,1210,1210,97613
 SK0321509019,Staré Hory,Stare Hory,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.84018,19.12272,441,441,97602
 SK0321509027,Strelníky,Strelniky,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.72219,19.39382,322,322,97655
 SK0321509035,Špania Dolina,Spania Dolina,municipality,,SK0321,Banská Bystrica,SK032,Banskobystrický,48.80708,19.13164,237,237,97401
@@ -1329,7 +1329,7 @@ SK0321580244,Malachov,Malachov,municipality,,SK0321,Banská Bystrica,SK032,Bansk
 SK0322516597,Svätý Anton,Svaty Anton,municipality,,SK0322,Banská Štiavnica,SK032,Banskobystrický,48.41846,18.93902,689,689,96972
 SK0322516601,Baďan,Badan,municipality,,SK0322,Banská Štiavnica,SK032,Banskobystrický,48.33228,18.84459,135,135,96901
 SK0322516627,Banská Belá,Banska Bela,municipality,,SK0322,Banská Štiavnica,SK032,Banskobystrický,48.47494,18.93502,575,575,96615
-SK0322516643,Banská Štiavnica,Banska Stiavnica,city,,SK0322,Banská Štiavnica,SK032,Banskobystrický,48.45134,18.90407,4206,8412,96615|96901
+SK0322516643,Banská Štiavnica,Banska Stiavnica,city,,SK0322,Banská Štiavnica,SK032,Banskobystrický,48.45134,18.90407,4210,8420,96615|96901
 SK0322516651,Banský Studenec,Bansky Studenec,municipality,,SK0322,Banská Štiavnica,SK032,Banskobystrický,48.44767,18.97468,480,480,96901
 SK0322516678,Beluj,Beluj,municipality,,SK0322,Banská Štiavnica,SK032,Banskobystrický,48.35215,18.89233,175,175,96901
 SK0322516716,Dekýš,Dekys,municipality,,SK0322,Banská Štiavnica,SK032,Banskobystrický,48.39646,18.81531,147,147,96901
@@ -1717,7 +1717,7 @@ SK032A516538,Vrbovka,Vrbovka,municipality,,SK032A,Veľký Krtíš,SK032,Banskoby
 SK032A516546,Záhorce,Zahorce,municipality,,SK032A,Veľký Krtíš,SK032,Banskobystrický,48.10856,19.34024,388,388,99106
 SK032A516554,Závada,Zavada,municipality,,SK032A,Veľký Krtíš,SK032,Banskobystrický,48.29074,19.48681,152,152,99121
 SK032A516562,Zombor,Zombor,municipality,,SK032A,Veľký Krtíš,SK032,Banskobystrický,48.13633,19.44819,71,71,99122
-SK032A516571,Želovce,Zelovce,municipality,,SK032A,Veľký Krtíš,SK032,Banskobystrický,48.12312,19.35467,647,647,99105|99106
+SK032A516571,Želovce,Zelovce,municipality,,SK032A,Veľký Krtíš,SK032,Banskobystrický,48.12312,19.35467,648,648,99105|99106
 SK032A558192,Malý Krtíš,Maly Krtis,municipality,,SK032A,Veľký Krtíš,SK032,Banskobystrický,48.18922,19.35318,213,213,99001
 SK032A558206,Malé Straciny,Male Straciny,municipality,,SK032A,Veľký Krtíš,SK032,Banskobystrický,48.20944,19.41323,105,105,99001
 SK032A558214,Veľké Straciny,Velke Straciny,municipality,,SK032A,Veľký Krtíš,SK032,Banskobystrický,48.19634,19.39597,78,78,99001
@@ -1734,7 +1734,7 @@ SK032B518506,Kováčová,Kovacova,municipality,,SK032B,Zvolen,SK032,Banskobystri
 SK032B518581,Lešť (vojenský obvod),Lest (vojensky obvod),military_district,,SK032B,Zvolen,SK032,Banskobystrický,48.37431,19.21889,18,18,96263|99201
 SK032B518654,Michalková,Michalkova,municipality,,SK032B,Zvolen,SK032,Banskobystrický,48.50784,19.14884,72,72,96261
 SK032B518662,Očová,Ocova,municipality,,SK032B,Zvolen,SK032,Banskobystrický,48.60137,19.29036,1864,1864,96212|96223
-SK032B518671,Ostrá Lúka,Ostra Luka,municipality,,SK032B,Zvolen,SK032,Banskobystrický,48.54690,19.05274,177,177,96261
+SK032B518671,Ostrá Lúka,Ostra Luka,municipality,,SK032B,Zvolen,SK032,Banskobystrický,48.54690,19.05274,178,178,96261
 SK032B518689,Pliešovce,Pliesovce,municipality,,SK032B,Zvolen,SK032,Banskobystrický,48.42721,19.16849,1598,1598,96263
 SK032B518697,Podzámčok,Podzamcok,municipality,,SK032B,Zvolen,SK032,Banskobystrický,48.50123,19.10669,276,276,96261
 SK032B518727,Sása,Sasa,municipality,,SK032B,Zvolen,SK032,Banskobystrický,48.43570,19.13330,483,483,96262
@@ -1745,14 +1745,14 @@ SK032B518891,Turová,Turova,municipality,,SK032B,Zvolen,SK032,Banskobystrický,4
 SK032B518972,Zvolenská Slatina,Zvolenska Slatina,municipality,,SK032B,Zvolen,SK032,Banskobystrický,48.56331,19.26233,1477,1477,96201
 SK032B518981,Železná Breznica,Zelezna Breznica,municipality,,SK032B,Zvolen,SK032,Banskobystrický,48.61498,19.01083,357,357,96234
 SK032B558087,Lukavica,Lukavica,municipality,,SK032B,Zvolen,SK032,Banskobystrický,48.64162,19.20937,137,137,96231
-SK032B558133,Lieskovec,Lieskovec,municipality,,SK032B,Zvolen,SK032,Banskobystrický,48.57787,19.18792,651,651,96001|96221
+SK032B558133,Lieskovec,Lieskovec,municipality,,SK032B,Zvolen,SK032,Banskobystrický,48.57787,19.18792,651,651,96001|96221|96601
 SK032B581585,Veľká Lúka,Velka Luka,municipality,,SK032B,Zvolen,SK032,Banskobystrický,48.62935,19.16726,369,369,96231
 SK032C516759,Hodruša-Hámre,Hodrusa-Hamre,municipality,,SK032C,Žarnovica,SK032,Banskobystrický,48.45501,18.78993,1278,1278,96661|96663|96681
 SK032C516805,Horné Hámre,Horne Hamre,municipality,,SK032C,Žarnovica,SK032,Banskobystrický,48.49699,18.66366,539,539,96671|96681|96801
 SK032C516813,Hrabičov,Hrabicov,municipality,,SK032C,Žarnovica,SK032,Banskobystrický,48.53606,18.67035,326,326,96678
 SK032C516830,Hronský Beňadik,Hronsky Benadik,municipality,,SK032C,Žarnovica,SK032,Banskobystrický,48.34677,18.55846,942,942,96653
 SK032C516902,Kľak,Klak,municipality,,SK032C,Žarnovica,SK032,Banskobystrický,48.58301,18.64204,182,182,96677
-SK032C517062,Malá Lehota,Mala Lehota,municipality,,SK032C,Žarnovica,SK032,Banskobystrický,48.49840,18.56948,631,631,96642
+SK032C517062,Malá Lehota,Mala Lehota,municipality,,SK032C,Žarnovica,SK032,Banskobystrický,48.49840,18.56948,632,632,96642
 SK032C517097,Nová Baňa,Nova Bana,city,,SK032C,Žarnovica,SK032,Banskobystrický,48.43096,18.63374,3646,7292,96801
 SK032C517119,Ostrý Grúň,Ostry Grun,municipality,,SK032C,Žarnovica,SK032,Banskobystrický,48.56250,18.66324,340,340,96677
 SK032C517127,Píla,Pila,municipality,,SK032C,Žarnovica,SK032,Banskobystrický,48.52099,18.59540,154,154,96681
@@ -1887,7 +1887,7 @@ SK0411519952,Vyšný Tvarožec,Vysny Tvarozec,municipality,,SK0411,Bardejov,SK04
 SK0411519961,Zborov,Zborov,municipality,,SK0411,Bardejov,SK041,Prešovský,49.36580,21.30667,739,739,08633
 SK0411519979,Zlaté,Zlate,municipality,,SK0411,Bardejov,SK041,Prešovský,49.34069,21.20259,259,259,08601
 SK0412518638,Valaškovce,Valaskovce,military_district,,SK0412,Humenné,SK041,Prešovský,48.90031,22.00717,10,10,06783
-SK0412520004,Humenné,Humenne,city,,SK0412,Humenné,SK041,Prešovský,48.93583,21.90879,5939,11878,06601
+SK0412520004,Humenné,Humenne,city,,SK0412,Humenné,SK041,Prešovský,48.93583,21.90879,5938,11876,06601
 SK0412520012,Adidovce,Adidovce,municipality,,SK0412,Humenné,SK041,Prešovský,49.01591,22.03658,104,104,06732
 SK0412520021,Baškovce,Baskovce,municipality,,SK0412,Humenné,SK041,Prešovský,49.03330,21.83772,148,148,06723
 SK0412520055,Brekov,Brekov,municipality,,SK0412,Humenné,SK041,Prešovský,48.90515,21.83843,367,367,06601
@@ -2016,7 +2016,7 @@ SK0414543454,Pavľany,Pavlany,municipality,,SK0414,Levoča,SK041,Prešovský,49.
 SK0414543462,Poľanovce,Polanovce,municipality,,SK0414,Levoča,SK041,Prešovský,49.02424,20.84425,102,102,05305
 SK0414543471,Pongrácovce,Pongracovce,municipality,,SK0414,Levoča,SK041,Prešovský,49.01925,20.82305,59,59,05305
 SK0414543578,Spišské Podhradie,Spisske Podhradie,city,,SK0414,Levoča,SK041,Prešovský,49.00150,20.75229,1103,2206,05304
-SK0414543608,Spišský Hrhov,Spissky Hrhov,municipality,,SK0414,Levoča,SK041,Prešovský,48.99927,20.64116,552,552,05302
+SK0414543608,Spišský Hrhov,Spissky Hrhov,municipality,,SK0414,Levoča,SK041,Prešovský,48.99927,20.64116,553,553,05302
 SK0414543624,Spišský Štvrtok,Spissky Stvrtok,municipality,,SK0414,Levoča,SK041,Prešovský,49.00041,20.46627,691,691,05314
 SK0414543641,Studenec,Studenec,municipality,,SK0414,Levoča,SK041,Prešovský,49.01223,20.76901,197,197,05304
 SK0414543675,Torysky,Torysky,municipality,,SK0414,Levoča,SK041,Prešovský,49.09553,20.67694,180,180,05371
@@ -2046,12 +2046,12 @@ SK0415521060,Zbojné,Zbojne,municipality,,SK0415,Medzilaborce,SK041,Prešovský,
 SK0415521078,Zbudská Belá,Zbudska Bela,municipality,,SK0415,Medzilaborce,SK041,Prešovský,49.15296,21.94137,108,108,06701
 SK0415559610,Rokytovce,Rokytovce,municipality,,SK0415,Medzilaborce,SK041,Prešovský,49.26351,21.87652,84,84,06801
 SK0416523381,Poprad,Poprad,city,,SK0416,Poprad,SK041,Prešovský,49.05829,20.29804,8991,17982,05801|05951|08501
-SK0416523402,Batizovce,Batizovce,municipality,,SK0416,Poprad,SK041,Prešovský,49.07360,20.18504,724,724,05935
+SK0416523402,Batizovce,Batizovce,municipality,,SK0416,Poprad,SK041,Prešovský,49.07360,20.18504,725,725,05935
 SK0416523437,Gánovce,Ganovce,municipality,,SK0416,Poprad,SK041,Prešovský,49.02933,20.32241,542,542,05801
 SK0416523445,Gerlachov,Gerlachov,municipality,,SK0416,Poprad,SK041,Prešovský,49.09829,20.20564,306,306,05942
 SK0416523488,Hôrka,Horka,municipality,,SK0416,Poprad,SK041,Prešovský,49.02022,20.37898,680,680,05912
 SK0416523496,Hozelec,Hozelec,municipality,,SK0416,Poprad,SK041,Prešovský,49.03402,20.34696,280,280,05911
-SK0416523518,Hranovnica,Hranovnica,municipality,,SK0416,Poprad,SK041,Prešovský,48.99292,20.30740,1224,1224,05916
+SK0416523518,Hranovnica,Hranovnica,municipality,,SK0416,Poprad,SK041,Prešovský,48.99292,20.30740,1225,1225,05916
 SK0416523542,Jánovce,Janovce,municipality,,SK0416,Poprad,SK041,Prešovský,49.01676,20.43435,314,314,05913
 SK0416523593,Kravany,Kravany,municipality,,SK0416,Poprad,SK041,Prešovský,48.99766,20.20223,263,263,05918
 SK0416523631,Liptovská Teplička,Liptovska Teplicka,municipality,,SK0416,Poprad,SK041,Prešovský,48.96722,20.08813,704,704,05940
@@ -2109,7 +2109,7 @@ SK0417524620,Kapušany,Kapusany,municipality,,SK0417,Prešov,SK041,Prešovský,4
 SK0417524638,Kendice,Kendice,municipality,,SK0417,Prešov,SK041,Prešovský,48.92547,21.24291,543,543,08201
 SK0417524646,Klenov,Klenov,municipality,,SK0417,Prešov,SK041,Prešovský,48.92831,21.05519,161,161,08244
 SK0417524654,Kojatice,Kojatice,municipality,,SK0417,Prešov,SK041,Prešovský,48.99534,21.12966,363,363,08232
-SK0417524662,Kokošovce,Kokosovce,municipality,,SK0417,Prešov,SK041,Prešovský,48.94508,21.33810,345,345,08252
+SK0417524662,Kokošovce,Kokosovce,municipality,,SK0417,Prešov,SK041,Prešovský,48.94508,21.33810,346,346,08252
 SK0417524697,Krížovany,Krizovany,municipality,,SK0417,Prešov,SK041,Prešovský,48.97998,21.04850,141,141,08233
 SK0417524701,Kvačany,Kvacany,municipality,,SK0417,Prešov,SK041,Prešovský,48.94543,21.08757,127,127,08241
 SK0417524727,Lada,Lada,municipality,,SK0417,Prešov,SK041,Prešovský,49.04374,21.35870,273,273,08212
@@ -2161,7 +2161,7 @@ SK0417525456,Záhradné,Zahradne,municipality,,SK0417,Prešov,SK041,Prešovský,
 SK0417525472,Zlatá Baňa,Zlata Bana,municipality,,SK0417,Prešov,SK041,Prešovský,48.94902,21.42133,216,216,08252
 SK0417525499,Žehňa,Zehna,municipality,,SK0417,Prešov,SK041,Prešovský,48.91697,21.33761,233,233,08206
 SK0417525502,Žipov,Zipov,municipality,,SK0417,Prešov,SK041,Prešovský,48.96599,21.08445,126,126,08241
-SK0417525511,Župčany,Zupcany,municipality,,SK0417,Prešov,SK041,Prešovský,49.01341,21.15662,755,755,08001
+SK0417525511,Župčany,Zupcany,municipality,,SK0417,Prešov,SK041,Prešovský,49.01341,21.15662,756,756,08001
 SK0417556823,Medzany,Medzany,municipality,,SK0417,Prešov,SK041,Prešovský,49.04230,21.15430,411,411,08221
 SK0417559971,Lipníky,Lipniky,municipality,,SK0417,Prešov,SK041,Prešovský,49.04796,21.40745,240,240,08212
 SK0417559989,Suchá Dolina,Sucha Dolina,municipality,,SK0417,Prešov,SK041,Prešovský,48.91654,21.14232,111,111,08243
@@ -2268,7 +2268,7 @@ SK041A526886,Malý Lipník,Maly Lipnik,municipality,,SK041A,Stará Ľubovňa,SK0
 SK041A526894,Matysová,Matysova,municipality,,SK041A,Stará Ľubovňa,SK041,Prešovský,49.31868,20.75280,94,94,06546
 SK041A526908,Mníšek nad Popradom,Mnisek nad Popradom,municipality,,SK041A,Stará Ľubovňa,SK041,Prešovský,49.41359,20.71582,274,274,06522
 SK041A526916,Nižné Ružbachy,Nizne Ruzbachy,municipality,,SK041A,Stará Ľubovňa,SK041,Prešovský,49.28249,20.57538,223,223,06502
-SK041A526924,Nová Ľubovňa,Nova Lubovna,municipality,,SK041A,Stará Ľubovňa,SK041,Prešovský,49.27545,20.68427,835,835,06511
+SK041A526924,Nová Ľubovňa,Nova Lubovna,municipality,,SK041A,Stará Ľubovňa,SK041,Prešovský,49.27545,20.68427,836,836,06511
 SK041A526932,Obručné,Obrucne,municipality,,SK041A,Stará Ľubovňa,SK041,Prešovský,49.30502,20.98313,34,34,06542
 SK041A526941,Orlov,Orlov,municipality,,SK041A,Stará Ľubovňa,SK041,Prešovský,49.28498,20.87407,344,344,06543
 SK041A526959,Plaveč,Plavec,municipality,,SK041A,Stará Ľubovňa,SK041,Prešovský,49.26146,20.84167,569,569,06544
@@ -2432,7 +2432,7 @@ SK041D529117,Vyšný Kazimír,Vysny Kazimir,municipality,,SK041D,Vranov nad Top�
 SK041D529125,Sačurov,Sacurov,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.82088,21.69400,494,494,09413
 SK041D529133,Sečovská Polianka,Secovska Polianka,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.78336,21.68227,728,728,09414
 SK041D529141,Sedliská,Sedliska,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.90660,21.72863,387,387,09409
-SK041D529150,Skrabské,Skrabske,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,49.00751,21.57849,180,180,09433
+SK041D529150,Skrabské,Skrabske,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,49.00751,21.57849,181,181,09433
 SK041D529168,Slovenská Kajňa,Slovenska Kajna,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.96621,21.70066,235,235,09402
 SK041D529176,Soľ,Sol,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.92629,21.59751,518,518,09435
 SK041D529184,Štefanovce,Stefanovce,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.95950,21.77325,55,55,09401
@@ -2524,8 +2524,8 @@ SK0426521248,Bukovec,Bukovec,municipality,,SK0426,Košice - okolie,SK042,Košick
 SK0426521256,Bunetice,Bunetice,municipality,,SK0426,Košice - okolie,SK042,Košický,48.86114,21.39358,54,54,04447
 SK0426521264,Buzica,Buzica,municipality,,SK0426,Košice - okolie,SK042,Košický,48.53156,21.07602,349,349,04473
 SK0426521272,Cestice,Cestice,municipality,,SK0426,Košice - okolie,SK042,Košický,48.59172,21.10071,330,330,04471
-SK0426521281,Čakanovce,Cakanovce,municipality,,SK0426,Košice - okolie,SK042,Košický,48.76699,21.44214,165,165,04445
-SK0426521299,Čaňa,Cana,municipality,,SK0426,Košice - okolie,SK042,Košický,48.61059,21.32347,2018,2018,04414
+SK0426521281,Čakanovce,Cakanovce,municipality,,SK0426,Košice - okolie,SK042,Košický,48.76699,21.44214,166,166,04445
+SK0426521299,Čaňa,Cana,municipality,,SK0426,Košice - okolie,SK042,Košický,48.61059,21.32347,2019,2019,04414
 SK0426521302,Čečejovce,Cecejovce,municipality,,SK0426,Košice - okolie,SK042,Košický,48.59412,21.06334,775,775,04471
 SK0426521311,Čižatice,Cizatice,municipality,,SK0426,Košice - okolie,SK042,Košický,48.79591,21.39234,153,153,04447
 SK0426521329,Debraď,Debrad,municipality,,SK0426,Košice - okolie,SK042,Košický,48.65133,20.97755,193,193,04501
@@ -2633,7 +2633,7 @@ SK0427522414,Falkušovce,Falkusovce,municipality,,SK0427,Michalovce,SK042,Košic
 SK0427522431,Hatalov,Hatalov,municipality,,SK0427,Michalovce,SK042,Košický,48.66068,21.88834,237,237,07216
 SK0427522449,Hažín,Hazin,municipality,,SK0427,Michalovce,SK042,Košický,48.75265,22.01907,178,178,07234
 SK0427522465,Hnojné,Hnojne,municipality,,SK0427,Michalovce,SK042,Košický,48.77812,22.06928,88,88,07233
-SK0427522481,Horovce,Horovce,municipality,,SK0427,Michalovce,SK042,Košický,48.70556,21.76900,256,256,07202
+SK0427522481,Horovce,Horovce,municipality,,SK0427,Michalovce,SK042,Košický,48.70556,21.76900,257,257,07202
 SK0427522511,Iňačovce,Inacovce,municipality,,SK0427,Michalovce,SK042,Košický,48.69705,22.03127,177,177,07211
 SK0427522546,Jastrabie pri Michalovciach,Jastrabie pri Michalovciach,municipality,,SK0427,Michalovce,SK042,Košický,48.71234,22.02834,113,113,07211
 SK0427522562,Jovsa,Jovsa,municipality,,SK0427,Michalovce,SK042,Košický,48.81872,22.09324,307,307,07232
@@ -2700,8 +2700,8 @@ SK0427543870,Veľké Raškovce,Velke Raskovce,municipality,,SK0427,Michalovce,SK
 SK0427543888,Veľké Slemence,Velke Slemence,municipality,,SK0427,Michalovce,SK042,Košický,48.50992,22.14429,210,210,07677
 SK0427543942,Vojany,Vojany,municipality,,SK0427,Michalovce,SK042,Košický,48.56792,21.98818,353,353,07672
 SK0428514578,Bretka,Bretka,municipality,,SK0428,Rožňava,SK042,Košický,48.48820,20.34217,145,145,98046
-SK0428514748,Gemerská Panica,Gemerska Panica,municipality,,SK0428,Rožňava,SK042,Košický,48.47247,20.34923,362,362,98046
-SK0428525529,Rožňava,Roznava,city,,SK0428,Rožňava,SK042,Košický,48.65896,20.53222,3860,7720,04801
+SK0428514748,Gemerská Panica,Gemerska Panica,municipality,,SK0428,Rožňava,SK042,Košický,48.47247,20.34923,363,363,98046
+SK0428525529,Rožňava,Roznava,city,,SK0428,Rožňava,SK042,Košický,48.65844,20.53224,3908,7816,04801
 SK0428525537,Ardovo,Ardovo,municipality,,SK0428,Rožňava,SK042,Košický,48.53249,20.41682,90,90,04955
 SK0428525545,Betliar,Betliar,municipality,,SK0428,Rožňava,SK042,Košický,48.70276,20.50712,586,586,04921
 SK0428525553,Bohúňovo,Bohunovo,municipality,,SK0428,Rožňava,SK042,Košický,48.51331,20.38203,132,132,04912
