@@ -160,7 +160,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 02204,SK0312509132,Čadca,417441,Podzávoz,Podzavoz,49.46020,18.77961,4,8
 02302,SK0312509248,Krásno nad Kysucou,417271,Zákysučie,Zakysucie,49.37887,18.83036,424,848
 02302,SK0312509248,Krásno nad Kysucou,417282,Kalinov,Kalinov,49.39900,18.85411,688,1376
-02302,SK0312509248,Krásno nad Kysucou,417294,Blažkov,Blazkov,49.36886,18.84193,244,488
+02302,SK0312509248,Krásno nad Kysucou,417294,Blažkov,Blazkov,49.36886,18.84193,245,490
 02304,SK0312509477,Stará Bystrica,417208,Lány,Lany,49.34940,18.96336,199,199
 02305,SK0312509311,Nová Bystrica,403143,Harvelka,Harvelka,49.34661,19.01773,1,1
 02305,SK0312509311,Nová Bystrica,408384,Riečnica,Riecnica,49.30929,18.99248,1,1
@@ -461,7 +461,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 06201,SK0416560103,Vysoké Tatry,414591,Nový Smokovec,Novy Smokovec,49.13532,20.21423,253,506
 06201,SK0416560103,Vysoké Tatry,414621,Horný Smokovec,Horny Smokovec,49.13963,20.23618,76,152
 06401,SK041A526665,Stará Ľubovňa,409054,Podsadek,Podsadek,49.30970,20.70798,157,314
-06502,SK041A527092,Vyšné Ružbachy,413045,Ružbachy-kúpele,Ruzbachy-kupele,49.30312,20.55588,62,62
+06502,SK041A527092,Vyšné Ružbachy,413045,Ružbachy-kúpele,Ruzbachy-kupele,49.30312,20.55588,63,63
 06522,SK041A526908,Mníšek nad Popradom,406235,Pilhov,Pilhov,49.40710,20.70487,83,83
 06522,SK041A526908,Mníšek nad Popradom,413094,Pilhovčík,Pilhovcik,49.41638,20.69606,51,51
 06522,SK041A526908,Mníšek nad Popradom,413101,Medzibrodie,Medzibrodie,49.39966,20.75534,31,31
@@ -580,7 +580,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 08271,SK0418524310,Ďačov,414232,Budzín,Budzin,49.15552,20.94069,38,38
 08271,SK0418524816,Lúčka,414086,Potoky,Potoky,49.19534,20.98576,38,38
 08301,SK0418525146,Sabinov,400294,Orkucany,Orkucany,49.08801,21.11252,349,698
-08501,SK0411519006,Bardejov,401067,Bardejovská Nová Ves,Bardejovska Nova Ves,49.30314,21.31631,560,1120
+08501,SK0411519006,Bardejov,401067,Bardejovská Nová Ves,Bardejovska Nova Ves,49.30314,21.31631,561,1122
 08501,SK0411519006,Bardejov,402371,Dlhá Lúka,Dlha Luka,49.33253,21.29372,511,1022
 08501,SK0416523381,Poprad,407859,Veľká,Velka,49.05829,20.29804,1,2
 08604,SK0411519421,Kružlov,404883,Kružlovská Huta,Kruzlovska Huta,49.31780,21.13501,35,35
@@ -709,7 +709,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 91333,SK0229506010,Horná Súča,412741,Dolná Závrská,Dolna Zavrska,48.97213,17.96235,56,56
 91401,SK0229506559,Trenčianska Teplá,402394,Dobrá,Dobra,48.92298,18.10406,289,289
 91441,SK0229506281,Nemšová,404329,Kľúčové,Klucove,48.94930,18.08914,231,462
-91441,SK0229506281,Nemšová,405530,Ľuborča,Luborca,48.96131,18.10526,411,822
+91441,SK0229506281,Nemšová,405530,Ľuborča,Luborca,48.96131,18.10526,412,824
 91441,SK0229506281,Nemšová,411048,Trenčianska Závada,Trencianska Zavada,48.97807,18.07093,113,226
 91601,SK0224506524,Stará Turá,412510,Topolecká,Topolecka,48.80563,17.65524,306,612
 91601,SK0224506524,Stará Turá,412521,Súš,Sus,48.81305,17.67635,261,522
@@ -830,7 +830,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 93039,SK0211501662,Janíky,404032,Horné Janíky,Horne Janiky,48.14122,17.39386,293,293
 93039,SK0211580554,Čenkovce,418493,Maslovce,Maslovce,48.09254,17.44588,128,128
 93051,SK0211501972,Veľká Paka,410226,Čukárska Paka,Cukarska Paka,48.03224,17.38609,140,140
-93051,SK0211501972,Veľká Paka,410238,Malá Paka,Mala Paka,48.04681,17.39050,111,111
+93051,SK0211501972,Veľká Paka,410238,Malá Paka,Mala Paka,48.04681,17.39050,112,112
 93052,SK0211501859,Orechová Potôň,407252,Orechová Potôň-Lúky,Orechova Poton-Luky,48.08165,17.61871,11,11
 93101,SK0211501905,Šamorín,406181,Bučuháza,Bucuhaza,48.02952,17.33532,141,282
 93101,SK0211501905,Šamorín,406193,Kráľovianky,Kralovianky,48.01817,17.34655,196,392
@@ -1076,7 +1076,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 95845,SK0225505731,Veľký Klíž,410482,Klíž,Kliz,48.55108,18.36648,260,260
 95845,SK0225505731,Veľký Klíž,410494,Klížske Hradište,Klizske Hradiste,48.55751,18.37069,241,241
 96001,SK032B518158,Zvolen,404688,Kráľová,Kralova,48.50495,19.17756,94,188
-96001,SK032B518158,Zvolen,405681,Lukové,Lukove,48.60316,19.19438,5,10
+96001,SK032B518158,Zvolen,405681,Lukové,Lukove,48.60316,19.19438,4,8
 96001,SK032B518158,Zvolen,411281,Zolná,Zolna,48.59675,19.22145,2,4
 96001,SK032B518158,Zvolen,411309,Môťová,Motova,48.56064,19.15099,2714,5428
 96001,SK032B518158,Zvolen,412284,Neresnica,Neresnica,48.56382,19.13197,129,258
