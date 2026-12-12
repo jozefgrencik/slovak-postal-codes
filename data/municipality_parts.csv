@@ -124,7 +124,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 01854,SK0222557421,Slavnica,400063,Tlstá Hora,Tlsta Hora,49.02295,18.13792,17,17
 01854,SK0222557421,Slavnica,400075,Podhorie,Podhorie,49.01505,18.15978,57,57
 01861,SK0228512851,Beluša,403222,Hloža,Hloza,49.05119,18.31045,328,328
-01861,SK0228512851,Beluša,414505,Podhorie,Podhorie,49.03862,18.31191,303,303
+01861,SK0228512851,Beluša,414505,Podhorie,Podhorie,49.03862,18.31191,304,304
 01863,SK0222513296,Ladce,414347,Tunežice,Tunezice,49.02671,18.28082,202,202
 01864,SK0222513253,Košeca,414359,Nozdrovice,Nozdrovice,49.01491,18.27754,108,108
 01901,SK0222513156,Ilava,404299,Klobušice,Klobusice,48.98570,18.21842,501,1002
@@ -132,7 +132,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 02001,SK0228513610,Púchov,403581,Hoštiná,Hostina,49.16650,18.33355,152,304
 02001,SK0228513610,Púchov,403921,Ihrište,Ihriste,49.14944,18.30572,88,176
 02001,SK0228513610,Púchov,406788,Nosice,Nosice,49.12797,18.35545,348,696
-02001,SK0228513610,Púchov,408153,Horné Kočkovce,Horne Kockovce,49.11292,18.32519,1209,2418
+02001,SK0228513610,Púchov,408153,Horné Kočkovce,Horne Kockovce,49.11292,18.32519,1210,2420
 02001,SK0228513610,Púchov,408165,Vieska-Bezdedov,Vieska-Bezdedov,49.13577,18.29830,229,458
 02001,SK0228513610,Púchov,414293,Hrabovka,Hrabovka,49.12091,18.30744,139,278
 02051,SK0228512940,Dohňany,406363,Mostište,Mostiste,49.17026,18.30415,100,100
@@ -235,7 +235,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 02744,SK031A510084,Štefanov nad Oravou,409431,Dolný Štefanov,Dolny Stefanov,49.36239,19.54351,148,148
 02744,SK031A510084,Štefanov nad Oravou,409443,Horný Štefanov,Horny Stefanov,49.36361,19.52540,125,125
 02744,SK031A510114,Tvrdošín,404781,Krásna Hôrka,Krasna Horka,49.32274,19.54544,610,1220
-02744,SK031A510114,Tvrdošín,410007,Medvedzie,Medvedzie,49.32967,19.54463,505,1010
+02744,SK031A510114,Tvrdošín,410007,Medvedzie,Medvedzie,49.32967,19.54463,508,1016
 02754,SK0313509922,Oravská Poruba,407215,Zábrež,Zabrez,49.19871,19.25601,164,164
 02754,SK0313510165,Veličná,410172,Revišné,Revisne,49.21852,19.24360,202,202
 02801,SK031A510106,Trstená,410093,Ústie nad Priehradou,Ustie nad Priehradou,49.38087,19.58390,105,210
@@ -337,7 +337,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 03848,SK0319512699,Turček,409935,Dolný Turček,Dolny Turcek,48.76376,18.90633,76,76
 03848,SK0319512699,Turček,409947,Horný Turček,Horny Turcek,48.75707,18.92616,256,256
 03852,SK0316512508,Podhradie,400180,Konské,Konske,49.09935,19.07134,36,36
-03861,SK0316512036,Martin,408062,Priekopa,Priekopa,49.10332,18.93003,2108,4216
+03861,SK0316512036,Martin,408062,Priekopa,Priekopa,49.10332,18.93003,2109,4218
 03901,SK0319512729,Turčianske Teplice,402321,Diviaky,Diviaky,48.87791,18.85408,402,804
 03901,SK0319512729,Turčianske Teplice,402473,Dolná Štubňa,Dolna Stubna,48.84844,18.86172,223,446
 03901,SK0319512729,Turčianske Teplice,409961,Turčiansky Michal,Turciansky Michal,48.88450,18.86385,234,468
@@ -538,7 +538,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 08001,SK0417524140,Prešov,409297,Šalgovík,Salgovik,48.99541,21.28669,499,998
 08001,SK0417524140,Prešov,414256,Vydumanec,Vydumanec,48.98929,21.20791,1,2
 08001,SK0417524140,Prešov,414270,Cemjata,Cemjata,48.98061,21.17253,4,8
-08005,SK0417524140,Prešov,408890,Solivar,Solivar,48.97694,21.26815,2517,5034
+08005,SK0417524140,Prešov,408890,Solivar,Solivar,48.97694,21.26815,2518,5036
 08005,SK0417524140,Prešov,409297,Šalgovík,Salgovik,48.99787,21.28533,2,4
 08006,SK0417518590,Ľubotice,414098,Šarišské Lúky,Sarisske Luky,49.01449,21.26467,285,285
 08006,SK0417524140,Prešov,406752,Nižná Šebastová,Nizna Sebastova,49.02411,21.27901,1472,2944
@@ -626,7 +626,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 90089,SK0107507857,Častá,417543,Červený Kameň,Cerveny Kamen,48.39583,17.32517,24,24
 90101,SK0106508063,Malacky,417531,Vinohrádok,Vinohradok,48.41962,16.99747,24,48
 90201,SK0107508179,Pezinok,406442,Myslenice,Myslenice,48.28247,17.21841,21,42
-90203,SK0107508179,Pezinok,406442,Myslenice,Myslenice,48.27194,17.24653,751,1502
+90203,SK0107508179,Pezinok,406442,Myslenice,Myslenice,48.27194,17.24653,754,1508
 90301,SK0108503894,Kráľová pri Senci,418882,Bodov,Bodov,48.17938,17.41028,45,45
 90301,SK0108508217,Senec,417490,Svätý Martin,Svaty Martin,48.25971,17.36968,111,222
 90501,SK0215504203,Senica,404949,Kunov,Kunov,48.69572,17.40090,625,1250
@@ -780,7 +780,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 92901,SK0211501433,Dunajská Streda,402886,Malé Blahovo,Male Blahovo,48.00836,17.61116,1528,3056
 92901,SK0211501719,Kútniky,404951,Blažov,Blazov,47.98623,17.66040,375,375
 92901,SK0211501719,Kútniky,404974,Heďbeneéte,Hedbeneete,47.97496,17.65322,276,276
-92901,SK0211501719,Kútniky,404998,Töböréte,Toborete,47.97834,17.65760,289,289
+92901,SK0211501719,Kútniky,404998,Töböréte,Toborete,47.97834,17.65760,291,291
 92901,SK0211501719,Kútniky,416757,Kolónia,Kolonia,47.98560,17.66928,73,73
 92901,SK0211501883,Pataš,407411,Milinovice,Milinovice,47.86203,17.66809,43,43
 92901,SK0211501883,Pataš,407422,Pastúchy,Pastuchy,47.87539,17.65327,526,526
@@ -815,7 +815,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 93034,SK0211501581,Holice,403325,Veľká Budafa,Velka Budafa,47.99073,17.46514,170,170
 93034,SK0211501581,Holice,416794,Čechová,Cechova,48.01192,17.48163,187,187
 93035,SK0211501786,Michal na Ostrove,416733,Kolónia,Kolonia,48.03590,17.53048,101,101
-93036,SK0211501590,Horná Potôň,403428,Benkova Potôň,Benkova Poton,48.03887,17.49941,597,597
+93036,SK0211501590,Horná Potôň,403428,Benkova Potôň,Benkova Poton,48.03887,17.49941,599,599
 93036,SK0211501590,Horná Potôň,403430,Čečínska Potôň,Cecinska Poton,48.03617,17.51089,322,322
 93036,SK0211501735,Lehnice,405176,Masníkovo,Masnikovo,48.04064,17.47860,112,112
 93037,SK0211501735,Lehnice,405164,Malý Lég,Maly Leg,48.05424,17.45219,520,520
@@ -953,7 +953,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 94638,SK0231501336,Radvaň nad Dunajom,416319,Bystrička,Bystricka,47.76404,18.35798,17,17
 94639,SK0231501174,Iža,416435,Bokroš,Bokros,47.75076,18.25289,13,13
 94651,SK0231501280,Nesvady,416332,Sady,Sady,47.89154,18.03631,22,44
-94651,SK0231501280,Nesvady,416344,Aňalské Záhrady,Analske Zahrady,47.95780,18.14387,87,174
+94651,SK0231501280,Nesvady,416344,Aňalské Záhrady,Analske Zahrady,47.95780,18.14387,88,176
 94651,SK0231501280,Nesvady,416356,Aňala,Anala,47.95723,18.13692,125,250
 94654,SK0231501034,Bajč,416538,Vlkanovo,Vlkanovo,47.94631,18.23630,25,25
 94654,SK0231501034,Bajč,416540,Nový Diel,Novy Diel,47.92224,18.20967,9,9
@@ -1198,7 +1198,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 97213,SK0227514225,Nitrianske Pravno,406685,Vyšehradné,Vysehradne,48.88696,18.67007,117,117
 97222,SK0227514250,Nitrica,406703,Dvorníky nad Nitricou,Dvorniky nad Nitricou,48.70284,18.44505,210,210
 97222,SK0227514250,Nitrica,406715,Račice,Racice,48.70624,18.45551,359,359
-97224,SK0227513954,Diviacka Nová Ves,402310,Vrbany,Vrbany,48.74946,18.50322,170,170
+97224,SK0227513954,Diviacka Nová Ves,402310,Vrbany,Vrbany,48.74946,18.50322,171,171
 97225,SK0227513962,Diviaky nad Nitricou,400877,Banky,Banky,48.78156,18.49538,120,120
 97225,SK0227513962,Diviaky nad Nitricou,404135,Ješkova Ves nad Nitricou,Jeskova Ves nad Nitricou,48.77842,18.49005,134,134
 97225,SK0227513962,Diviaky nad Nitricou,405700,Mačov,Macov,48.77135,18.50184,131,131
@@ -1419,7 +1419,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 99102,SK032A516163,Ľuboriečka,412387,Osušie,Osusie,48.27167,19.55034,21,21
 99102,SK032A516163,Ľuboriečka,412399,Drnava,Drnava,48.24622,19.54288,15,15
 99103,SK032A515981,Dolné Strháre,400026,Selce,Selce,48.23184,19.37638,4,4
-99103,SK032A516295,Pôtor,407884,Žihľava,Zihlava,48.22382,19.43180,148,148
+99103,SK032A516295,Pôtor,407884,Žihľava,Zihlava,48.22382,19.43180,149,149
 99106,SK032A516147,Kováčovce,412405,Peťov,Petov,48.10496,19.48188,56,56
 99106,SK032A516546,Záhorce,412338,Selešťany,Selestany,48.09125,19.33829,99,99
 99107,SK032A516384,Slovenské Ďarmoty,412340,Iliašov,Iliasov,48.09654,19.26751,6,6
