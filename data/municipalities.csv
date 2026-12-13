@@ -700,7 +700,7 @@ SK0232502502,Lula,Lula,municipality,,SK0232,Levice,SK023,Nitriansky,48.17774,18.
 SK0232502511,Málaš,Malas,municipality,,SK0232,Levice,SK023,Nitriansky,48.05196,18.52798,275,275,93541|93567
 SK0232502537,Malé Ludince,Male Ludince,municipality,,SK0232,Levice,SK023,Nitriansky,47.98607,18.69798,93,93,93701
 SK0232502570,Mýtne Ludany,Mytne Ludany,municipality,,SK0232,Levice,SK023,Nitriansky,48.16717,18.65943,595,595,93556
-SK0232502588,Nová Dedina,Nova Dedina,municipality,,SK0232,Levice,SK023,Nitriansky,48.28175,18.64348,751,751,93401|93525
+SK0232502588,Nová Dedina,Nova Dedina,municipality,,SK0232,Levice,SK023,Nitriansky,48.28175,18.64348,750,750,93401|93525
 SK0232502596,Nový Tekov,Novy Tekov,municipality,,SK0232,Levice,SK023,Nitriansky,48.24457,18.51880,489,489,93533
 SK0232502600,Nýrovce,Nyrovce,municipality,,SK0232,Levice,SK023,Nitriansky,48.02385,18.57856,345,345,93567
 SK0232502618,Ondrejovce,Ondrejovce,municipality,,SK0232,Levice,SK023,Nitriansky,48.13603,18.51478,262,262,93551
@@ -2405,7 +2405,7 @@ SK041D528773,Kamenná Poruba,Kamenna Poruba,municipality,,SK041D,Vranov nad Top�
 SK041D528781,Kladzany,Kladzany,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.88518,21.74995,202,202,09421
 SK041D528790,Komárany,Komarany,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.92081,21.64034,170,170,09301
 SK041D528811,Kučín,Kucin,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.86913,21.74625,122,122,09421
-SK041D528820,Kvakovce,Kvakovce,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,49.01547,21.67752,1021,1021,09402
+SK041D528820,Kvakovce,Kvakovce,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,49.01547,21.67752,1020,1020,09402
 SK041D528838,Majerovce,Majerovce,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.89182,21.71626,147,147,09409
 SK041D528846,Malá Domaša,Mala Domasa,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.97004,21.71136,158,158,09402
 SK041D528854,Matiaška,Matiaska,municipality,,SK041D,Vranov nad Topľou,SK041,Prešovský,49.06189,21.58215,87,87,09431
@@ -2500,7 +2500,7 @@ SK0423599859,Košice-Poľov,Kosice-Polov,city_district,Košice,SK0423,Košice II
 SK0423599883,Košice-Sídlisko KVP,Kosice-Sidlisko KVP,city_district,Košice,SK0423,Košice II,SK042,Košický,48.71335,21.21415,790,1580,04015|04023
 SK0423599972,Košice-Luník IX,Kosice-Lunik IX,city_district,Košice,SK0423,Košice II,SK042,Košický,48.69711,21.22170,32,64,04011
 SK0424598682,Košice-Dargovských hrdinov,Kosice-Dargovskych hrdinov,city_district,Košice,SK0424,Košice III,SK042,Košický,48.73425,21.28356,1262,2524,04001|04013|04014|04022
-SK0424599018,Košice-Košická Nová Ves,Kosice-Kosicka Nova Ves,city_district,Košice,SK0424,Košice III,SK042,Košický,48.72860,21.30228,1333,2666,04001|04014|04022
+SK0424599018,Košice-Košická Nová Ves,Kosice-Kosicka Nova Ves,city_district,Košice,SK0424,Košice III,SK042,Košický,48.72860,21.30228,1334,2668,04001|04014|04022
 SK0425599093,Košice-Barca,Kosice-Barca,city_district,Košice,SK0425,Košice IV,SK042,Košický,48.67893,21.26377,1592,3184,04001|04011|04017
 SK0425599786,Košice-Šebastovce,Kosice-Sebastovce,city_district,Košice,SK0425,Košice IV,SK042,Košický,48.65451,21.26663,293,586,04017
 SK0425599794,Košice-Krásna,Kosice-Krasna,city_district,Košice,SK0425,Košice IV,SK042,Košický,48.67192,21.31741,2080,4160,04018

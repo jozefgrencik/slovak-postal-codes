@@ -461,7 +461,7 @@ postal_code,postal_code_formatted,municipality_code,municipality_name,municipali
 04013,040 13,SK0423598224,Košice-Západ,Kosice-Zapad,Košice,SK0423,Košice II,SK042,Košický,48.70317,21.22210,1,2,
 04013,040 13,SK0424598682,Košice-Dargovských hrdinov,Kosice-Dargovskych hrdinov,Košice,SK0424,Košice III,SK042,Košický,48.74311,21.26851,3,6,
 04014,040 14,SK0424598682,Košice-Dargovských hrdinov,Kosice-Dargovskych hrdinov,Košice,SK0424,Košice III,SK042,Košický,48.72757,21.28238,3,6,
-04014,040 14,SK0424599018,Košice-Košická Nová Ves,Kosice-Kosicka Nova Ves,Košice,SK0424,Košice III,SK042,Košický,48.72860,21.30228,1330,2660,
+04014,040 14,SK0424599018,Košice-Košická Nová Ves,Kosice-Kosicka Nova Ves,Košice,SK0424,Košice III,SK042,Košický,48.72860,21.30228,1331,2662,
 04015,040 15,SK0423598216,Košice-Myslava,Kosice-Myslava,Košice,SK0423,Košice II,SK042,Košický,48.72520,21.18947,102,204,
 04015,040 15,SK0423599841,Košice-Šaca,Kosice-Saca,Košice,SK0423,Košice II,SK042,Košický,48.62874,21.17956,2775,5550,
 04015,040 15,SK0423599859,Košice-Poľov,Kosice-Polov,Košice,SK0423,Košice II,SK042,Košický,48.66511,21.19182,452,904,
@@ -1574,7 +1574,7 @@ postal_code,postal_code_formatted,municipality_code,municipality_name,municipali
 09401,094 01,SK041D529184,Štefanovce,Stefanovce,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.95950,21.77325,55,55,
 09401,094 01,SK041D529192,Tovarné,Tovarne,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.91336,21.75811,304,304,
 09401,094 01,SK041D529206,Tovarnianska Polianka,Tovarnianska Polianka,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.89903,21.77303,45,45,
-09402,094 02,SK041D528820,Kvakovce,Kvakovce,,SK041D,Vranov nad Topľou,SK041,Prešovský,49.01547,21.67752,1021,1021,
+09402,094 02,SK041D528820,Kvakovce,Kvakovce,,SK041D,Vranov nad Topľou,SK041,Prešovský,49.01547,21.67752,1020,1020,
 09402,094 02,SK041D528846,Malá Domaša,Mala Domasa,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.97004,21.71136,158,158,
 09402,094 02,SK041D529168,Slovenská Kajňa,Slovenska Kajna,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.96621,21.70066,235,235,
 09402,094 02,SK041D544086,Benkovce,Benkovce,,SK041D,Vranov nad Topľou,SK041,Prešovský,48.95035,21.71005,161,161,
@@ -2225,7 +2225,7 @@ postal_code,postal_code_formatted,municipality_code,municipality_name,municipali
 93522,935 22,SK0232502421,Kozárovce,Kozarovce,,SK0232,Levice,SK023,Nitriansky,48.31796,18.52505,1032,1032,
 93523,935 23,SK0232502707,Rybník,Rybnik,,SK0232,Levice,SK023,Nitriansky,48.29271,18.56126,983,983,
 93524,935 24,SK0232502111,Čajkov,Cajkov,,SK0232,Levice,SK023,Nitriansky,48.29341,18.60109,697,697,
-93525,935 25,SK0232502588,Nová Dedina,Nova Dedina,,SK0232,Levice,SK023,Nitriansky,48.28211,18.64355,729,729,"Gondovo, Kamenec (25-774), Opatová, Svätý Kríž, Tekovská Nová Ves"
+93525,935 25,SK0232502588,Nová Dedina,Nova Dedina,,SK0232,Levice,SK023,Nitriansky,48.28211,18.64355,728,728,"Gondovo, Kamenec (25-774), Opatová, Svätý Kríž, Tekovská Nová Ves"
 93526,935 26,SK0232502766,Starý Tekov,Stary Tekov,,SK0232,Levice,SK023,Nitriansky,48.24483,18.53517,784,784,
 93527,935 27,SK0232502341,Hronské Kosihy,Hronske Kosihy,,SK0232,Levice,SK023,Nitriansky,48.26680,18.59195,347,347,
 93527,935 27,SK0232502669,Podlužany,Podluzany,,SK0232,Levice,SK023,Nitriansky,48.25325,18.60550,421,421,
