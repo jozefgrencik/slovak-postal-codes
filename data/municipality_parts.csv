@@ -133,7 +133,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 02001,SK0228513610,Púchov,403921,Ihrište,Ihriste,49.14944,18.30572,88,176
 02001,SK0228513610,Púchov,406788,Nosice,Nosice,49.12797,18.35545,348,696
 02001,SK0228513610,Púchov,408153,Horné Kočkovce,Horne Kockovce,49.11292,18.32519,1210,2420
-02001,SK0228513610,Púchov,408165,Vieska-Bezdedov,Vieska-Bezdedov,49.13577,18.29830,229,458
+02001,SK0228513610,Púchov,408165,Vieska-Bezdedov,Vieska-Bezdedov,49.13577,18.29830,230,460
 02001,SK0228513610,Púchov,414293,Hrabovka,Hrabovka,49.12091,18.30744,139,278
 02051,SK0228512940,Dohňany,406363,Mostište,Mostiste,49.17026,18.30415,100,100
 02051,SK0228512940,Dohňany,411115,Zbora,Zbora,49.18243,18.28502,202,202
@@ -320,7 +320,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 03601,SK0316512036,Martin,405991,Tomčany,Tomcany,49.06337,18.94196,201,402
 03601,SK0316512036,Martin,408062,Priekopa,Priekopa,49.10250,18.93370,15,30
 03601,SK0316512036,Martin,411024,Záturčie,Zaturcie,49.08736,18.91648,1042,2084
-03601,SK0316512036,Martin,415224,Podháj,Podhaj,49.08037,18.90305,2906,5812
+03601,SK0316512036,Martin,415224,Podháj,Podhaj,49.08037,18.90305,2905,5810
 03601,SK0316512036,Martin,415236,Košúty,Kosuty,49.08869,18.93748,235,470
 03601,SK0316512036,Martin,415248,Jahodníky,Jahodniky,49.05479,18.91674,466,932
 03802,SK0316545961,Turčianske Jaseno,415182,Horné Jaseno,Horne Jaseno,49.02153,18.99768,133,133
@@ -409,7 +409,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 05376,SK042A543357,Mlynky,413264,Havrania Dolina,Havrania Dolina,48.86390,20.42793,44,44
 05376,SK042A543357,Mlynky,413276,Biele Vody,Biele Vody,48.86232,20.39897,95,95
 05401,SK0414543292,Levoča,411050,Závada,Zavada,49.06808,20.65259,110,220
-05401,SK0414543292,Levoča,413288,Levočské Lúky,Levocske Luky,48.97947,20.57647,52,104
+05401,SK0414543292,Levoča,413288,Levočské Lúky,Levocske Luky,48.97947,20.57647,54,108
 05401,SK0414543292,Levoča,413290,Levočská Dolina,Levocska Dolina,49.06959,20.60660,97,194
 05801,SK0416523381,Poprad,406004,Matejovce,Matejovce,49.08163,20.32662,30,60
 05801,SK0416523381,Poprad,407835,Spišská Sobota,Spisska Sobota,49.06526,20.31001,1270,2540
@@ -444,7 +444,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 05960,SK0416560103,Vysoké Tatry,414591,Nový Smokovec,Novy Smokovec,49.13710,20.22056,3,6
 05960,SK0416560103,Vysoké Tatry,414610,Kežmarské Žľaby,Kezmarske Zlaby,49.19453,20.29941,27,54
 05960,SK0416560103,Vysoké Tatry,414621,Horný Smokovec,Horny Smokovec,49.14324,20.24056,1,2
-05972,SK0413523399,Abrahámovce,414682,Pikovce,Pikovce,49.03948,20.45958,40,40
+05972,SK0413523399,Abrahámovce,414682,Pikovce,Pikovce,49.03996,20.46288,41,41
 05981,SK0416560103,Vysoké Tatry,409091,Dolný Smokovec,Dolny Smokovec,49.12826,20.24731,234,468
 05983,SK0416560103,Vysoké Tatry,414608,Nová Polianka,Nova Polianka,49.11980,20.15206,70,140
 05984,SK0416560103,Vysoké Tatry,414529,Vyšné Hágy,Vysne Hagy,49.11874,20.12485,58,116
@@ -792,7 +792,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 93003,SK0211501697,Kostolné Kračany,404536,Amadeho Kračany,Amadeho Kracany,47.96330,17.57683,160,160
 93003,SK0211501697,Kostolné Kračany,404550,Kynceľove Kračany,Kyncelove Kracany,47.97034,17.56010,75,75
 93003,SK0211501697,Kostolné Kračany,404561,Moravské Kračany,Moravske Kracany,47.96935,17.56225,116,116
-93003,SK0211501697,Kostolné Kračany,404573,Pinkove Kračany,Pinkove Kracany,47.97319,17.57251,193,193
+93003,SK0211501697,Kostolné Kračany,404573,Pinkove Kračany,Pinkove Kracany,47.97319,17.57251,192,192
 93003,SK0211501697,Kostolné Kračany,416769,Šipošovské Kračany,Siposovske Kracany,47.96949,17.57475,287,287
 93003,SK0211501701,Kráľovičove Kračany,404720,Etreho Kračany,Etreho Kracany,47.98208,17.54588,170,170
 93003,SK0211501701,Kráľovičove Kračany,404731,Jastrabie Kračany,Jastrabie Kracany,48.00202,17.54832,133,133
@@ -1082,7 +1082,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 96001,SK032B518158,Zvolen,412284,Neresnica,Neresnica,48.56382,19.13197,129,258
 96201,SK032B518972,Zvolenská Slatina,411311,Slatinka,Slatinka,48.55667,19.21151,77,77
 96202,SK0324518921,Vígľaš,411942,Pstruša,Pstrusa,48.55046,19.31411,44,44
-96204,SK0324580520,Korytárky,400154,Zlatnô,Zlatno,48.55208,19.45764,58,58
+96204,SK0324580520,Korytárky,400154,Zlatnô,Zlatno,48.55208,19.45764,59,59
 96205,SK0324518271,Detvianska Huta,412168,Žabica,Zabica,48.57245,19.61452,53,53
 96205,SK0324518271,Detvianska Huta,412170,Vrchdobroč,Vrchdobroc,48.54675,19.57338,69,69
 96205,SK0324518271,Detvianska Huta,412181,Komárno,Komarno,48.58001,19.59382,90,90
@@ -1391,7 +1391,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 98545,SK0324511510,Látky,415406,Paseky,Paseky,48.57725,19.64859,69,69
 98545,SK0324511510,Látky,415418,Nový Svet,Novy Svet,48.56084,19.62055,81,81
 98545,SK0324511510,Látky,415420,Mláky,Mlaky,48.59895,19.66302,87,87
-98545,SK0324511510,Látky,415431,Čechánky,Cechanky,48.54685,19.59574,124,124
+98545,SK0324511510,Látky,415431,Čechánky,Cechanky,48.54685,19.59574,126,126
 98545,SK0327511315,Cinobaňa,415558,Žihľava,Zihlava,48.52917,19.59894,11,11
 98545,SK0327511315,Cinobaňa,415583,Hrnčiarky,Hrnciarky,48.50404,19.63629,1,1
 98551,SK0324511731,Podkriváň,400105,Bukovinka,Bukovinka,48.49311,19.43197,60,60
