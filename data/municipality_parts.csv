@@ -2,7 +2,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 01001,SK031B517402,Žilina,401810,Bytčica,Bytcica,49.19334,18.72710,63,126
 01001,SK031B517402,Žilina,406284,Mojšova Lúčka,Mojsova Lucka,49.19448,18.81053,210,420
 01001,SK031B517402,Žilina,409133,Strážov,Strazov,49.23338,18.70723,268,536
-01001,SK031B517402,Žilina,409832,Trnové,Trnove,49.19337,18.78833,955,1910
+01001,SK031B517402,Žilina,409832,Trnové,Trnove,49.19337,18.78833,956,1912
 01001,SK031B517402,Žilina,411401,Budatín,Budatin,49.21630,18.74316,1,2
 01001,SK031B517402,Žilina,411413,Závodie,Zavodie,49.22636,18.71615,12,24
 01001,SK031B517402,Žilina,411425,Žilinská Lehota,Zilinska Lehota,49.24485,18.67859,140,280
@@ -66,7 +66,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 01401,SK0311517461,Bytča,408130,Pšurnovice,Psurnovice,49.24295,18.50901,314,628
 01401,SK0311517461,Bytča,411814,Beňov,Benov,49.18837,18.48828,46,92
 01501,SK031B517917,Rajec,418778,Charubina,Charubina,49.08254,18.59632,2,4
-01701,SK0226512842,Považská Bystrica,402631,Dolný Moštenec,Dolny Mostenec,49.08763,18.44319,324,648
+01701,SK0226512842,Považská Bystrica,402631,Dolný Moštenec,Dolny Mostenec,49.08763,18.44319,325,650
 01701,SK0226512842,Považská Bystrica,403544,Horný Moštenec,Horny Mostenec,49.07317,18.45525,243,486
 01701,SK0226512842,Považská Bystrica,406156,Milochov,Milochov,49.13549,18.39486,2,4
 01701,SK0226512842,Považská Bystrica,407276,Orlové,Orlove,49.12900,18.42826,397,794
@@ -428,7 +428,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 05938,SK0416523933,Štrba,418547,Štrbské Pleso,Strbske Pleso,49.05870,20.07675,1,1
 05939,SK0416524107,Šuňava,406764,Nižná Šuňava,Nizna Sunava,49.02876,20.09874,326,326
 05939,SK0416524107,Šuňava,410860,Vyšná Šuňava,Vysna Sunava,49.03126,20.07966,325,325
-05941,SK0416523933,Štrba,414517,Tatranská Štrba,Tatranska Strba,49.08612,20.06885,256,256
+05941,SK0416523933,Štrba,414517,Tatranská Štrba,Tatranska Strba,49.08612,20.06885,259,259
 05941,SK0416523933,Štrba,418547,Štrbské Pleso,Strbske Pleso,49.11640,20.06384,1,1
 05951,SK0416523381,Poprad,406004,Matejovce,Matejovce,49.08056,20.32533,701,1402
 05951,SK0416523381,Poprad,407835,Spišská Sobota,Spisska Sobota,49.06901,20.31154,1,2
@@ -1186,7 +1186,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 97101,SK0227513881,Prievidza,413938,Prievidza IV. Kopanice,Prievidza IV. Kopanice,48.77865,18.64222,957,1914
 97101,SK0227513881,Prievidza,413940,Prievidza III. Necpaly,Prievidza III. Necpaly,48.78223,18.62859,1566,3132
 97101,SK0227513881,Prievidza,413951,Prievidza II. Píly,Prievidza II. Pily,48.77273,18.60405,2658,5316
-97101,SK0227513881,Prievidza,413963,Prievidza I. Staré Mesto,Prievidza I. Stare Mesto,48.76796,18.62624,3099,6198
+97101,SK0227513881,Prievidza,413963,Prievidza I. Staré Mesto,Prievidza I. Stare Mesto,48.76796,18.62624,3098,6196
 97101,SK0227513903,Bojnice,413902,Kúty,Kuty,48.79331,18.62067,30,60
 97201,SK0227513903,Bojnice,401419,Dubnica,Dubnica,48.79282,18.58725,515,1030
 97201,SK0227513903,Bojnice,413902,Kúty,Kuty,48.79013,18.61914,1,2
