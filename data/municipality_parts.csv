@@ -249,11 +249,11 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 02957,SK0317509906,Oravská Lesná,416927,Tanečník,Tanecnik,49.38660,19.17892,61,61
 02957,SK0317509906,Oravská Lesná,416939,Pribišská,Pribisska,49.37111,19.20657,258,258
 02957,SK0317509906,Oravská Lesná,416941,Mrzáčka,Mrzacka,49.37127,19.19299,48,48
-02957,SK0317509906,Oravská Lesná,416952,Lehotská,Lehotska,49.37523,19.16378,160,160
+02957,SK0317509906,Oravská Lesná,416952,Lehotská,Lehotska,49.37523,19.16378,161,161
 02957,SK0317509906,Oravská Lesná,416964,Jasenovská,Jasenovska,49.36232,19.15912,331,331
 02957,SK0317509906,Oravská Lesná,416976,Flajšová,Flajsova,49.34955,19.16157,88,88
 02957,SK0317509906,Oravská Lesná,416988,Demänová,Demanova,49.38632,19.12994,25,25
-02957,SK0317509906,Oravská Lesná,416990,Bučina,Bucina,49.37382,19.17882,106,106
+02957,SK0317509906,Oravská Lesná,416990,Bučina,Bucina,49.37382,19.17882,107,107
 02957,SK0317509906,Oravská Lesná,417002,Brišovka,Brisovka,49.36581,19.17920,109,109
 02963,SK0317509850,Mútne,417026,Mútňanská Píla,Mutnanska Pila,49.46768,19.29681,100,100
 02963,SK0317509850,Mútne,417038,Duľov,Dulov,49.43739,19.31677,52,52
@@ -292,7 +292,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 03223,SK0315510572,Kvačany,405012,Dlhá Lúka,Dlha Luka,49.16399,19.53609,117,117
 03223,SK0315510653,Liptovská Sielnica,415832,Brnice,Brnice,49.13742,19.51312,6,6
 03223,SK0315510700,Liptovské Matiašovce,415819,Vyšné Matiašovce,Vysne Matiasovce,49.16377,19.55956,60,60
-03223,SK0315510700,Liptovské Matiašovce,415821,Nižné Matiašovce,Nizne Matiasovce,49.15348,19.54724,114,114
+03223,SK0315510700,Liptovské Matiašovce,415821,Nižné Matiašovce,Nizne Matiasovce,49.15348,19.54724,115,115
 03233,SK0315510564,Kráľova Lehota,415844,Svarín,Svarin,49.01278,19.85048,31,31
 03242,SK0315510963,Pribylina,418561,Podbanské,Podbanske,49.14335,19.89256,81,81
 03242,SK0416560103,Vysoké Tatry,414580,Podbanské,Podbanske,49.15261,19.92379,41,82
@@ -361,7 +361,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 04455,SK0426522147,Veľká Ida,416149,Gomboš,Gombos,48.57238,21.17240,94,94
 04457,SK0426521400,Haniska,416216,Grajciar,Grajciar,48.59478,21.26281,21,21
 04471,SK0426521302,Čečejovce,416228,Seleška,Seleska,48.62278,21.06059,113,113
-04474,SK0426521876,Perín-Chym,400233,Vyšný Lánec,Vysny Lanec,48.52917,21.12799,110,110
+04474,SK0426521876,Perín-Chym,400233,Vyšný Lánec,Vysny Lanec,48.52917,21.12799,111,111
 04474,SK0426521876,Perín-Chym,407460,Chym,Chym,48.53014,21.16464,100,100
 04474,SK0426521876,Perín-Chym,407471,Perín,Perin,48.53433,21.18735,384,384
 04501,SK0426521698,Moldava nad Bodvou,401699,Budulov,Budulov,48.58828,20.99217,174,348
@@ -615,7 +615,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 90029,SK0108508136,Nová Dedinka,406831,Dedinka pri Dunaji,Dedinka pri Dunaji,48.17981,17.35189,899,899
 90029,SK0108508136,Nová Dedinka,406843,Nová Ves pri Dunaji,Nova Ves pri Dunaji,48.18980,17.36117,582,582
 90031,SK0106508233,Stupava,409182,Mást,Mast,48.26319,17.05924,2,4
-90042,SK0108508098,Miloslavov,417520,Alžbetin Dvor,Alzbetin Dvor,48.08811,17.31492,2248,2248
+90042,SK0108508098,Miloslavov,417520,Alžbetin Dvor,Alzbetin Dvor,48.08811,17.31492,2249,2249
 90042,SK0108545333,Dunajská Lužná,404044,Jánošíková,Janosikova,48.07794,17.26541,1140,1140
 90042,SK0108545333,Dunajská Lužná,406879,Nová Lipnica,Nova Lipnica,48.08119,17.27100,592,592
 90042,SK0108545333,Dunajská Lužná,406922,Nové Košariská,Nove Kosariska,48.08933,17.26692,1574,1574
@@ -644,7 +644,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 90615,SK0223504467,Košariská,413446,Horné Košariská,Horne Kosariska,48.66995,17.61227,188,188
 90633,SK0215504297,Cerová,408438,Rozbehy,Rozbehy,48.56644,17.41966,219,219
 90633,SK0215504297,Cerová,413471,Lieskové,Lieskove,48.58449,17.37447,201,201
-90701,SK0223504581,Myjava,409923,Turá Lúka,Tura Luka,48.74780,17.52524,61,122
+90701,SK0223504581,Myjava,409923,Turá Lúka,Tura Luka,48.74780,17.52524,62,124
 90703,SK0223504581,Myjava,409923,Turá Lúka,Tura Luka,48.74712,17.52848,773,1546
 90841,SK0215504891,Šaštín-Stráže,409376,Stráže nad Myjavou,Straze nad Myjavou,48.64812,17.13750,680,1360
 90841,SK0215504891,Šaštín-Stráže,409388,Šaštín,Sastin,48.63564,17.15228,1058,2116
@@ -717,8 +717,8 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 91601,SK0224506524,Stará Turá,412545,Jazviny,Jazviny,48.79866,17.64188,72,144
 91601,SK0224506524,Stará Turá,412557,Černochov Vrch,Cernochov Vrch,48.76561,17.65827,145,290
 91611,SK0224505897,Bzince pod Javorinou,401845,Hrubá Strana,Hruba Strana,48.83302,17.74511,190,190
-91611,SK0224505897,Bzince pod Javorinou,401857,Hrušové,Hrusove,48.77505,17.75371,122,122
-91611,SK0224505897,Bzince pod Javorinou,412776,Cetuna,Cetuna,48.82683,17.72704,203,203
+91611,SK0224505897,Bzince pod Javorinou,401857,Hrušové,Hrusove,48.77505,17.75371,121,121
+91611,SK0224505897,Bzince pod Javorinou,412776,Cetuna,Cetuna,48.82683,17.72704,202,202
 91611,SK0224505897,Bzince pod Javorinou,418511,Vrzavka,Vrzavka,48.81028,17.75209,35,35
 91612,SK0224506184,Lubina,412594,Miškech Dedinka,Miskech Dedinka,48.80420,17.69902,120,120
 91612,SK0224506184,Lubina,412601,Hrnčiarové,Hrnciarove,48.81718,17.70290,403,403
@@ -820,11 +820,11 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 93036,SK0211501735,Lehnice,405176,Masníkovo,Masnikovo,48.04064,17.47860,112,112
 93037,SK0211501735,Lehnice,405164,Malý Lég,Maly Leg,48.05424,17.45219,520,520
 93037,SK0211501735,Lehnice,405176,Masníkovo,Masnikovo,48.03984,17.47844,34,34
-93037,SK0211501735,Lehnice,405188,Sása,Sasa,48.05887,17.44462,415,415
+93037,SK0211501735,Lehnice,405188,Sása,Sasa,48.05887,17.44462,416,416
 93037,SK0211501735,Lehnice,405190,Veľký Lég,Velky Leg,48.05332,17.45973,516,516
 93038,SK0211501808,Nový Život,407010,Eliášovce,Eliasovce,48.11896,17.46585,663,663
 93038,SK0211501808,Nový Život,407021,Tonkovce,Tonkovce,48.11851,17.44173,481,481
-93038,SK0211501808,Nový Život,407033,Vojtechovce,Vojtechovce,48.10117,17.47748,238,238
+93038,SK0211501808,Nový Život,407033,Vojtechovce,Vojtechovce,48.10117,17.47748,239,239
 93039,SK0211501662,Janíky,404019,Búštelek,Bustelek,48.14508,17.39134,66,66
 93039,SK0211501662,Janíky,404021,Dolné Janíky,Dolne Janiky,48.13422,17.40544,249,249
 93039,SK0211501662,Janíky,404032,Horné Janíky,Horne Janiky,48.14122,17.39386,293,293
@@ -839,7 +839,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 93201,SK0211501522,Veľký Meder,403982,Ižop,Izop,47.84911,17.74020,425,850
 93401,SK0232502031,Levice,401985,Čankov,Cankov,48.19609,18.70830,238,476
 93401,SK0232502031,Levice,403570,Horša,Horsa,48.24000,18.69261,148,296
-93401,SK0232502031,Levice,404147,Kalinčiakovo,Kalinciakovo,48.20035,18.65677,618,1236
+93401,SK0232502031,Levice,404147,Kalinčiakovo,Kalinciakovo,48.20035,18.65677,621,1242
 93401,SK0232502031,Levice,405917,Malý Kiar,Maly Kiar,48.18321,18.67610,172,344
 93401,SK0232502031,Levice,416101,Nixbrod,Nixbrod,48.21728,18.63504,174,348
 93401,SK0232502031,Levice,416113,Ladislavov Dvor,Ladislavov Dvor,48.21336,18.56302,61,122
@@ -860,7 +860,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 93525,SK0232502588,Nová Dedina,406820,Tekovská Nová Ves,Tekovska Nova Ves,48.27467,18.63266,234,234
 93525,SK0232502588,Nová Dedina,416034,Svätý Kríž,Svaty Kriz,48.27094,18.65515,31,31
 93525,SK0232502588,Nová Dedina,416046,Kamenec,Kamenec,48.25309,18.66764,6,6
-93532,SK0232502413,Kalná nad Hronom,404172,Kalná,Kalna,48.19916,18.51897,619,619
+93532,SK0232502413,Kalná nad Hronom,404172,Kalná,Kalna,48.19916,18.51897,620,620
 93532,SK0232502413,Kalná nad Hronom,404184,Kalnica,Kalnica,48.21045,18.52066,190,190
 93532,SK0232502413,Kalná nad Hronom,406261,Mochovce,Mochovce,48.26856,18.45113,113,113
 93533,SK0232502596,Nový Tekov,406995,Marušová,Marusova,48.23517,18.52211,103,103
@@ -969,7 +969,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 94703,SK0231501140,Hurbanovo,401341,Bohatá,Bohata,47.88740,18.20405,881,1762
 94703,SK0231501140,Hurbanovo,416461,Nová Trstená,Nova Trstena,47.88897,18.24970,89,178
 94901,SK0233500011,Nitra,402709,Dražovce,Drazovce,48.35184,18.05813,833,1666
-94901,SK0233500011,Nitra,406612,Horné Krškany,Horne Krskany,48.28599,18.07748,64,128
+94901,SK0233500011,Nitra,406612,Horné Krškany,Horne Krskany,48.28599,18.07748,65,130
 94901,SK0233500011,Nitra,406624,Čermáň,Cerman,48.29579,18.07092,1757,3514
 94901,SK0233500011,Nitra,406636,Kynek,Kynek,48.31227,18.03395,544,1088
 94901,SK0233500011,Nitra,406648,Mlynárce,Mlynarce,48.31458,18.05568,501,1002
@@ -985,7 +985,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 94905,SK0233500011,Nitra,406612,Horné Krškany,Horne Krskany,48.28451,18.08841,526,1052
 94905,SK0233500011,Nitra,414955,Staré Mesto,Stare Mesto,48.28892,18.08391,4,8
 94907,SK0233500011,Nitra,406650,Chrenová,Chrenova,48.31327,18.10741,1,2
-94907,SK0233500011,Nitra,410275,Janíkovce,Janikovce,48.28804,18.13674,1006,2012
+94907,SK0233500011,Nitra,410275,Janíkovce,Janikovce,48.28804,18.13674,1008,2016
 94911,SK0233500011,Nitra,402503,Dolné Krškany,Dolne Krskany,48.25886,18.08206,1,2
 94911,SK0233500011,Nitra,406636,Kynek,Kynek,48.30811,18.03934,78,156
 94911,SK0233500011,Nitra,406648,Mlynárce,Mlynarce,48.31226,18.05160,7,14
@@ -1001,7 +1001,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 95124,SK0233500640,Nové Sady,401924,Sila,Sila,48.40721,17.97146,161,161
 95124,SK0233500640,Nové Sady,414920,Ceroviny,Ceroviny,48.42691,17.94142,36,36
 95125,SK0233500313,Hruboňovo,403751,Výčapky,Vycapky,48.45252,18.02558,134,134
-95125,SK0233500313,Hruboňovo,414931,Suľany,Sulany,48.44136,18.02468,177,177
+95125,SK0233500313,Hruboňovo,414931,Suľany,Sulany,48.44136,18.02468,178,178
 95126,SK0233500780,Šurianky,414906,Perkovce,Perkovce,48.40003,18.02758,23,23
 95131,SK0235500739,Močenok,414918,Gorazdov,Gorazdov,48.19060,17.95673,4,4
 95134,SK0233500046,Báb,400804,Malý Báb,Maly Bab,48.30739,17.86661,316,316
@@ -1018,7 +1018,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 95175,SK0237500062,Beladice,418419,Malé Chrašťany,Male Chrastany,48.32157,18.30518,75,75
 95175,SK0237500062,Beladice,418421,Veľké Chrašťany,Velke Chrastany,48.33835,18.30066,347,347
 95176,SK0237500810,Tesárske Mlyňany,409613,Mlyňany,Mlynany,48.33190,18.35474,292,292
-95176,SK0237500810,Tesárske Mlyňany,409625,Tesáre nad Žitavou,Tesare nad Zitavou,48.34277,18.36027,406,406
+95176,SK0237500810,Tesárske Mlyňany,409625,Tesáre nad Žitavou,Tesare nad Zitavou,48.34277,18.36027,407,407
 95187,SK0237500925,Volkovce,410720,Závada,Zavada,48.33731,18.45073,72,72
 95187,SK0237500925,Volkovce,414888,Olichov,Olichov,48.35631,18.47552,65,65
 95188,SK0233500470,Lúčnica nad Žitavou,405656,Martinová,Martinova,48.20059,18.28145,116,116
@@ -1051,7 +1051,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 95654,SK0221545651,Veľké Držkovce,402163,Čuklasovce,Cuklasovce,48.73919,18.14031,97,97
 95654,SK0221545651,Veľké Držkovce,402485,Dolné Držkovce,Dolne Drzkovce,48.73214,18.17822,149,149
 95654,SK0221545651,Veľké Držkovce,403477,Horné Držkovce,Horne Drzkovce,48.73690,18.16654,73,73
-95701,SK0221505625,Uhrovec,410044,Látkovce,Latkovce,48.70691,18.35623,46,46
+95701,SK0221505625,Uhrovec,410044,Látkovce,Latkovce,48.70691,18.35623,47,47
 95701,SK0221542652,Bánovce nad Bebravou,401251,Biskupice,Biskupice,48.70924,18.24349,150,300
 95701,SK0221542652,Bánovce nad Bebravou,403519,Horné Ozorovce,Horne Ozorovce,48.73651,18.23475,52,104
 95701,SK0221542652,Bánovce nad Bebravou,405840,Malé Chlievany,Male Chlievany,48.72208,18.24058,163,326
@@ -1096,7 +1096,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 96205,SK0324518468,Hriňová,412119,Jasenovo,Jasenovo,48.56693,19.51553,71,142
 96205,SK0324518468,Hriňová,412121,Biele Vody,Biele Vody,48.62330,19.62328,28,56
 96205,SK0324518468,Hriňová,418596,Blato,Blato,48.57388,19.46578,96,192
-96205,SK0324518468,Hriňová,418602,Krivec,Krivec,48.57167,19.48984,929,1858
+96205,SK0324518468,Hriňová,418602,Krivec,Krivec,48.57167,19.48984,931,1862
 96205,SK0324518468,Hriňová,418614,Pivnička,Pivnicka,48.59113,19.50023,127,254
 96205,SK0324518468,Hriňová,418626,Priehalina,Priehalina,48.59893,19.51867,189,378
 96205,SK0324518468,Hriňová,418638,Riečka,Riecka,48.58336,19.50763,188,376
@@ -1256,7 +1256,7 @@ postal_code,municipality_code,municipality_name,part_code,part_name,part_name_as
 97404,SK0321508438,Banská Bystrica,418924,Fončorda,Foncorda,48.73026,19.12024,1108,2216
 97404,SK0321508438,Banská Bystrica,418948,Uhlisko,Uhlisko,48.72815,19.16368,1,2
 97405,SK0321508438,Banská Bystrica,400932,Sásová,Sasova,48.75482,19.15246,5,10
-97405,SK0321508438,Banská Bystrica,400944,Radvaň,Radvan,48.71980,19.12266,924,1848
+97405,SK0321508438,Banská Bystrica,400944,Radvaň,Radvan,48.71980,19.12266,925,1850
 97405,SK0321508438,Banská Bystrica,400956,Podlavice,Podlavice,48.74176,19.10437,22,44
 97405,SK0321508438,Banská Bystrica,400968,Kremnička,Kremnicka,48.69636,19.12807,340,680
 97405,SK0321508438,Banská Bystrica,400981,Senica,Senica,48.74858,19.18809,1,2
