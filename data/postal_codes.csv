@@ -1,5 +1,5 @@
 postal_code,postal_code_formatted,municipality_code,municipality_name,municipality_name_ascii,city_name,district_code,district_name,region_code,region_name,latitude,longitude,address_points,weight,applies_to
-01001,010 01,SK031B517402,Žilina,Zilina,,SK031B,Žilina,SK031,Žilinský,49.21630,18.74316,6394,12788,
+01001,010 01,SK031B517402,Žilina,Zilina,,SK031B,Žilina,SK031,Žilinský,49.21630,18.74316,6396,12792,
 01001,010 01,SK031B517801,Mojš,Mojs,,SK031B,Žilina,SK031,Žilinský,49.20160,18.82170,536,536,
 01003,010 03,SK031B517402,Žilina,Zilina,,SK031B,Žilina,SK031,Žilinský,49.23925,18.74130,2032,4064,
 01004,010 04,SK031B517402,Žilina,Zilina,,SK031B,Žilina,SK031,Žilinský,49.20914,18.72032,1816,3632,
@@ -1663,7 +1663,7 @@ postal_code,postal_code_formatted,municipality_code,municipality_name,municipali
 82102,821 02,SK0107508101,Modra,Modra,,SK0107,Pezinok,SK010,Bratislavský,48.33892,17.31022,1,2,
 82103,821 03,SK0102529320,Bratislava-Ružinov,Bratislava-Ruzinov,Bratislava,SK0102,Bratislava II,SK010,Bratislavský,48.15557,17.16712,469,938,
 82104,821 04,SK0102529320,Bratislava-Ružinov,Bratislava-Ruzinov,Bratislava,SK0102,Bratislava II,SK010,Bratislavský,48.16215,17.16496,6188,12376,
-82105,821 05,SK0102529320,Bratislava-Ružinov,Bratislava-Ruzinov,Bratislava,SK0102,Bratislava II,SK010,Bratislavský,48.14609,17.17121,2074,4148,
+82105,821 05,SK0102529320,Bratislava-Ružinov,Bratislava-Ruzinov,Bratislava,SK0102,Bratislava II,SK010,Bratislavský,48.14609,17.17121,2075,4150,
 82106,821 06,SK0102529311,Bratislava-Podunajské Biskupice,Bratislava-Podunajske Biskupice,Bratislava,SK0102,Bratislava II,SK010,Bratislavský,48.12849,17.20969,3971,7942,
 82106,821 06,SK0102529320,Bratislava-Ružinov,Bratislava-Ruzinov,Bratislava,SK0102,Bratislava II,SK010,Bratislavský,48.15971,17.18288,1,2,
 82106,821 06,SK0102529338,Bratislava-Vrakuňa,Bratislava-Vrakuna,Bratislava,SK0102,Bratislava II,SK010,Bratislavský,48.14478,17.20308,18,36,
@@ -2204,7 +2204,7 @@ postal_code,postal_code_formatted,municipality_code,municipality_name,municipali
 93052,930 52,SK0211582522,Potônske Lúky,Potonske Luky,,SK0211,Dunajská Streda,SK021,Trnavský,48.09189,17.59143,248,248,
 93101,931 01,SK0211501905,Šamorín,Samorin,,SK0211,Dunajská Streda,SK021,Trnavský,48.02652,17.31376,4766,9532,
 93201,932 01,SK0211501522,Veľký Meder,Velky Meder,,SK0211,Dunajská Streda,SK021,Trnavský,47.85661,17.76867,5135,10270,
-93401,934 01,SK0232502031,Levice,Levice,,SK0232,Levice,SK023,Nitriansky,48.21367,18.61192,7220,14440,
+93401,934 01,SK0232502031,Levice,Levice,,SK0232,Levice,SK023,Nitriansky,48.21367,18.61192,7222,14444,
 93401,934 01,SK0232502430,Krškany,Krskany,,SK0232,Levice,SK023,Nitriansky,48.21579,18.67317,447,447,
 93401,934 01,SK0232502588,Nová Dedina,Nova Dedina,,SK0232,Levice,SK023,Nitriansky,48.25426,18.66764,22,22,Kamenec (1-22)
 93401,934 01,SK0235504025,Šaľa,Sala,,SK0235,Šaľa,SK023,Nitriansky,48.16545,17.88202,1,2,
